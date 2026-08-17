@@ -1,0 +1,10 @@
+# OS junk
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Large generated data files (regenerate via each project's load script)
+03-tableau-healthcare-dashboard/data/cms_inpatient_2019_2023.csv
