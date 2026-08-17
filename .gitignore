@@ -8,3 +8,6 @@ __pycache__/
 
 # Large generated data files (regenerate via each project's load script)
 03-tableau-healthcare-dashboard/data/cms_inpatient_2019_2023.csv
+
+# Tableau temp/lock files
+.~*.twbr
