@@ -16,7 +16,8 @@ Desktop isn't available on Mac, Tableau Public is Mac-native and free).
 ~/Documents/portfolio/
 ├── 01-sql-hospital-readmissions/data/
 ├── 02-python-telehealth-noshow/data/
-└── 03-tableau-healthcare-dashboard/data/
+├── 03-tableau-healthcare-dashboard/data/
+└── 04-drug-access-forecasting/data/
 ```
 This folder is its own git repo (`git init` run 2026-08-17 directly inside
 `~/Documents/portfolio`), separate from an unrelated repo that turned out to be
@@ -85,23 +86,81 @@ rooted at the home directory. No GitHub remote set yet.
   directly) plus an exported dashboard image, both referenced in the README.
 - Status: **complete.** Full writeup in `03-tableau-healthcare-dashboard/README.md`.
 
+## Project 4 - BigQuery + Python + Tableau: Drug Access & Affordability Forecasting (Phase 2 flagship)
+Started 2026-08-18. Unlike Projects 1-3 (one tool each), this is a single deep
+project spanning all three skills, deliberately chosen after phase 1 felt like
+breadth over depth. Reach goal: land a data analyst role at a privatized
+telehealth company (e.g. Hims & Hers). Job postings pulled from Hims & Hers and
+Nordstrom both listed BigQuery + Python pipelines + forecasting as real
+requirements, which shaped this project's stack and technique.
+
+- **Question:** how does prescription drug cost and demand vary and trend
+  across Hims & Hers' core service lines (weight loss/GLP-1s, hair loss,
+  sexual health, mental health)? North star metric is **spend per
+  prescription** (chosen deliberately to tie into the accessibility thesis
+  running through Projects 2 and 3: rising or high cost-per-script is a
+  direct access barrier, not just a finance metric). Secondary metrics:
+  prescription volume and category growth rate.
+- **Data:** Medicaid State Drug Utilization Data (SDUD), data.medicaid.gov,
+  2019-2024, quarterly granularity (24 quarters), filtered from the full
+  national dataset (each year is ~500MB / ~5M rows covering every drug in
+  every state) down to just the ~15 target drugs via
+  `04-drug-access-forecasting/fetch_sdud.py`. Also pulled CMS's annual
+  Medicare Part D Spending by Drug file (2020-2024, one row per drug with
+  wide year columns) as a secondary source, though its 5 annual points per
+  drug are too few for real forecasting on their own, SDUD's 24 quarters is
+  the primary forecasting backbone.
+- **Stack:** BigQuery (new for phase 2, `gcloud`/`bq` CLI installed via
+  Homebrew, project `portfolio-drug-access`, running in free Sandbox mode
+  with billing disabled so there's zero cost risk) for data loading/shaping,
+  Python for a properly time-based forecasting model (train/test split
+  respecting time order, real accuracy metrics like MAPE, not just a fitted
+  trend line), Tableau for the exec-facing north star metric dashboard.
+- **Deliverable requirement:** must include concrete business recommendations,
+  not just technical findings, e.g. flagging a category with rising
+  cost-per-script alongside plateauing demand growth as an emerging access
+  barrier worth a specific business response.
+- **Honest framing:** this is market-wide Medicaid data, a legitimate proxy
+  for industry-level demand/cost trends in these drug categories, not Hims &
+  Hers' own internal numbers (which aren't public). State this plainly.
+- **Findings:** 3 of 4 categories got cheaper or held flat 2019-2024
+  (sexual_health -67%, hair_loss +16%, mental_health +18%); weight_loss got
+  39% more expensive despite ~5x demand growth, no generic GLP-1s exist yet
+  to bring the price down the way generic competition did for the others.
+- **Forecasting:** trend/seasonality diagnosed per category before picking
+  a method (Holt linear trend for weight_loss/sexual_health, Holt-Winters
+  for hair_loss/mental_health, which have real seasonality). Time-based
+  train/test split, MAPE 2.8-11.0% across categories. Forward forecast to
+  all of 2025 with simulation-based uncertainty bands; caught and fixed a
+  bug where additive error produced impossible negative cost bounds, fixed
+  with multiplicative error instead.
+- **Published live**, unlike Project 3: `Save to Tableau Public` worked
+  cleanly this time since the whole workbook was built in the correct
+  Tableau Public Desktop app from the start. Live at
+  public.tableau.com/app/profile/ian.castorillo/viz/prescriptionDrugAcessAndAffordability/DrugAccessAffordability
+- Status: **complete.** Full writeup in `04-drug-access-forecasting/README.md`.
+
 ## Status so far
 - [x] conda env `portfolio` created and activated, libraries installed
 - [x] DB Browser for SQLite installed
 - [x] Tableau Public installed
+- [x] `gcloud`/`bq` CLI installed, GCP project `portfolio-drug-access` created, BigQuery enabled in free Sandbox mode
 - [x] Project 1 (SQL): complete
 - [x] Project 2 (Python): complete
 - [x] Project 3 (Tableau): complete
+- [x] Project 4 (BigQuery + Python + Tableau): complete
 
-All 3 portfolio projects are done as of 2026-08-17.
+All 4 portfolio projects are done as of 2026-08-18.
 
 ## Important framing note for interviews
 Projects 1 and 2 use public Kaggle datasets deliberately framed around realistic
 telehealth/healthcare-analytics business questions, not real proprietary data. Be
-upfront about that; it reads as more credible than implying otherwise. Project 3
-uses real official CMS data rather than Kaggle, worth mentioning as a deliberate
-step up when it comes up. Be ready to say what you'd do differently with real
-production/patient-level data in each case.
+upfront about that; it reads as more credible than implying otherwise. Projects 3
+and 4 use real official government data (CMS, Medicaid) rather than Kaggle, worth
+mentioning as a deliberate step up when it comes up. Project 4 is market-wide
+Medicaid data, a proxy for industry trends, not any single company's internal
+numbers, same honesty standard. Be ready to say what you'd do differently with
+real production/patient-level or company-internal data in each case.
 
 ## Writing style for portfolio deliverables
 No em dashes, and avoid stock AI-sounding phrasing (delve, leverage, robust,
