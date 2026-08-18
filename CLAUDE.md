@@ -17,7 +17,8 @@ Desktop isn't available on Mac, Tableau Public is Mac-native and free).
 ├── 01-sql-hospital-readmissions/data/
 ├── 02-python-telehealth-noshow/data/
 ├── 03-tableau-healthcare-dashboard/data/
-└── 04-drug-access-forecasting/data/
+├── 04-drug-access-forecasting/data/
+└── 05-facilities-maintenance-analytics/data/
 ```
 This folder is its own git repo (`git init` run 2026-08-17 directly inside
 `~/Documents/portfolio`), separate from an unrelated repo that turned out to be
@@ -140,6 +141,53 @@ requirements, which shaped this project's stack and technique.
   public.tableau.com/app/profile/ian.castorillo/viz/prescriptionDrugAcessAndAffordability/DrugAccessAffordability
 - Status: **complete.** Full writeup in `04-drug-access-forecasting/README.md`.
 
+## Project 5 - Python + Tableau: Facilities Maintenance Analytics (Reactive vs. Proactive)
+Started 2026-08-18, right after Project 4 and the GitHub remote setup. Different origin
+from every other project: built from the user's own real work data (a real employer's
+facilities-maintenance export), not Kaggle or government data.
+
+- **Data handling:** the raw file contained real personnel names, building numbers, and
+  company identity, a different risk profile than every prior project. Gitignored
+  immediately on discovery, confirmed nothing had ever been committed. Rather than just
+  anonymizing personnel names as originally requested, flagged the broader risk (company
+  name, building numbers, right to publish this data at all) directly and let the user
+  choose the path. Chosen path: rebuild the dataset as **fully synthetic**, statistically
+  shaped to match real patterns with zero real identifiers, rather than anonymizing the
+  real export. Company/building framing: fully generic, no real or invented company name
+  anywhere in the project.
+- **Architecture:** the real file was read locally, one time, only to extract abstract
+  statistical parameters (per-building volume/late-rate arrays, technician workload
+  proportions, task-duration distribution shape, monthly volume shape), hardcoded as
+  plain unlabeled number arrays into `05-facilities-maintenance-analytics/
+  generate_synthetic_data.py`, which is fully committed and has zero dependency on the
+  real file.
+- **Built:** 639 synthetic preventive-maintenance work orders, Jan-June, 22 buildings, 9
+  technicians. EDA found building volume and reliability are decoupled (busiest buildings
+  well-managed at 18-20% late, several low-volume buildings run 42-85% late), an
+  8-building priority watch list identified from a real gap in the data, Mechanical/
+  Utility Systems work overrepresented on the watch list by 11-13pp, and a technician
+  workload concentration (4 of 9 technicians carry ~2x the workload of the other 5,
+  confirmed in both task count and actual minutes worked, not a counting artifact, though
+  late rate itself doesn't vary by technician). Explicitly ruled out a technician-
+  building "ownership" pattern as a real finding after determining it was an artifact of
+  how the synthetic generator assigns technicians (independent of building), not a
+  discovered fact, an example of stating a limitation directly rather than overselling a
+  result. Caught and fixed a units bug (task duration was mislabeled `work_hours`,
+  corrected to `work_minutes` after the numbers didn't hold up physically as hours, e.g.
+  one technician would have logged ~170 "hours" a week).
+- **Dashboard:** two Tableau tabs (Reliability Overview: KPIs, volume-vs-reliability
+  scatter, priority watch list, maintenance-type breakdown; Staffing & Trends: workload-
+  concentration KPI, technician workload chart, monthly trend with dual-axis volume/late
+  rate). Hit and fixed several real Tableau bugs along the way: repeated-value SUM
+  aggregation inflating KPIs/legends (same root cause recurring across Building Volume,
+  Late Rate, and workload fields, fixed each time by switching to AVG/MIN or converting
+  to Dimension), an unscoped filter action leaking a second field into cross-chart
+  filtering, and an LOD calculation requiring explicit aggregation wrapping when
+  referenced inside another calculated field.
+- **Published live**: public.tableau.com/app/profile/ian.castorillo/viz/
+  FacilityMaintenanceBuildingandTechnicianAnalysis/ReliabilityOverview
+- Status: **complete.** Full writeup in `05-facilities-maintenance-analytics/README.md`.
+
 ## Status so far
 - [x] conda env `portfolio` created and activated, libraries installed
 - [x] DB Browser for SQLite installed
@@ -149,8 +197,9 @@ requirements, which shaped this project's stack and technique.
 - [x] Project 2 (Python): complete
 - [x] Project 3 (Tableau): complete
 - [x] Project 4 (BigQuery + Python + Tableau): complete
+- [x] Project 5 (Python + Tableau, built from real work data, rebuilt fully synthetic): complete
 
-All 4 portfolio projects are done as of 2026-08-18.
+All 5 portfolio projects are done as of 2026-08-17.
 
 ## Important framing note for interviews
 Projects 1 and 2 use public Kaggle datasets deliberately framed around realistic
@@ -159,8 +208,12 @@ upfront about that; it reads as more credible than implying otherwise. Projects 
 and 4 use real official government data (CMS, Medicaid) rather than Kaggle, worth
 mentioning as a deliberate step up when it comes up. Project 4 is market-wide
 Medicaid data, a proxy for industry trends, not any single company's internal
-numbers, same honesty standard. Be ready to say what you'd do differently with
-real production/patient-level or company-internal data in each case.
+numbers, same honesty standard. Project 5 started from the user's own real
+employer data and was deliberately rebuilt as fully synthetic before any of it
+touched the repo, worth walking through that decision process directly in an
+interview, it demonstrates data-privacy judgment, not just analysis skill. Be
+ready to say what you'd do differently with real production/patient-level or
+company-internal data in each case.
 
 ## Writing style for portfolio deliverables
 No em dashes, and avoid stock AI-sounding phrasing (delve, leverage, robust,

@@ -11,3 +11,6 @@ __pycache__/
 
 # Tableau temp/lock files
 .~*.twbr
+
+# Raw unanonymized source data, real employer data, never commit as-is
+GRIFOLS_work/

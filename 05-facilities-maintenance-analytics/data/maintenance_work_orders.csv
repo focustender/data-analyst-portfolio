@@ -1,0 +1,640 @@
+building,maintenance_type,technician_id,month,scheduled_start,scheduled_finish,actual_finish,days_late,work_minutes,status
+Building B,Electrical / Lighting,Technician 06,February,2023-02-15,2023-02-21,2023-02-21,0,15,On Time
+Building A,Electrical / Lighting,Technician 03,April,2023-04-08,2023-04-14,2023-04-04,-10,9,On Time
+Building C,Structural / Building Envelope,Technician 06,January,2023-01-22,2023-01-28,2023-01-20,-8,7,On Time
+Building F,General Facility Inspection,Technician 02,May,2023-05-08,2023-05-14,2023-05-14,0,136,On Time
+Building A,Structural / Building Envelope,Technician 01,January,2023-01-15,2023-01-21,2023-01-17,-4,136,On Time
+Building L,Electrical / Lighting,Technician 04,June,2023-06-22,2023-06-28,2023-06-21,-7,111,On Time
+Building J,Mechanical / Utility Systems,Technician 09,February,2023-02-01,2023-02-07,2023-01-29,-9,62,On Time
+Building I,Plumbing / Drainage,Technician 01,June,2023-06-08,2023-06-14,2023-06-07,-7,9,On Time
+Building B,Structural / Building Envelope,Technician 02,May,2023-05-22,2023-05-28,2023-05-22,-6,12,On Time
+Building E,Electrical / Lighting,Technician 03,April,2023-04-15,2023-04-21,2023-04-15,-6,15,On Time
+Building F,Structural / Building Envelope,Technician 06,May,2023-05-01,2023-05-07,2023-05-05,-2,15,On Time
+Building G,Plumbing / Drainage,Technician 01,May,2023-05-08,2023-05-14,2023-05-08,-6,13,On Time
+Building B,Electrical / Lighting,Technician 03,June,2023-06-08,2023-06-14,2023-06-21,7,12,Late
+Building A,Structural / Building Envelope,Technician 05,February,2023-02-08,2023-02-14,2023-02-13,-1,9,On Time
+Building Q,Compliance / Regulatory,Technician 03,April,2023-04-22,2023-04-28,2023-04-29,1,11,Late
+Building A,Electrical / Lighting,Technician 01,January,2023-01-08,2023-01-14,2023-01-13,-1,3,On Time
+Building T,Mechanical / Utility Systems,Technician 01,April,2023-04-01,2023-04-07,2023-04-13,6,12,Late
+Building C,Structural / Building Envelope,Technician 03,February,2023-02-22,2023-02-28,2023-02-19,-9,4,On Time
+Building E,Structural / Building Envelope,Technician 03,April,2023-04-08,2023-04-14,2023-04-23,9,15,Late
+Building T,Structural / Building Envelope,Technician 07,April,2023-04-15,2023-04-21,2023-04-14,-7,9,On Time
+Building D,Plumbing / Drainage,Technician 04,March,2023-03-22,2023-03-28,2023-03-20,-8,12,On Time
+Building B,General Facility Inspection,Technician 05,April,2023-04-01,2023-04-07,2023-04-07,0,56,On Time
+Building A,Electrical / Lighting,Technician 09,May,2023-05-15,2023-05-21,2023-05-26,5,113,Late
+Building C,Structural / Building Envelope,Technician 03,May,2023-05-08,2023-05-14,2023-05-05,-9,9,On Time
+Building R,Structural / Building Envelope,Technician 03,March,2023-03-08,2023-03-14,2023-03-26,12,1,Late
+Building I,General Facility Inspection,Technician 08,April,2023-04-08,2023-04-14,2023-04-12,-2,14,On Time
+Building D,Plumbing / Drainage,Technician 02,June,2023-06-15,2023-06-21,2023-06-17,-4,9,On Time
+Building V,General Facility Inspection,Technician 05,January,2023-01-01,2023-01-07,2023-01-05,-2,47,On Time
+Building S,Plumbing / Drainage,Technician 05,January,2023-01-01,2023-01-07,2022-12-29,-9,14,On Time
+Building G,Electrical / Lighting,Technician 01,January,2023-01-08,2023-01-14,2023-01-10,-4,13,On Time
+Building G,Mechanical / Utility Systems,Technician 03,April,2023-04-01,2023-04-07,2023-03-31,-7,129,On Time
+Building C,Mechanical / Utility Systems,Technician 02,March,2023-03-22,2023-03-28,2023-03-20,-8,17,On Time
+Building A,Structural / Building Envelope,Technician 01,May,2023-05-08,2023-05-14,2023-05-09,-5,21,On Time
+Building B,Structural / Building Envelope,Technician 03,April,2023-04-08,2023-04-14,2023-04-04,-10,14,On Time
+Building A,Electrical / Lighting,Technician 02,March,2023-03-15,2023-03-21,2023-03-13,-8,9,On Time
+Building E,Structural / Building Envelope,Technician 06,June,2023-06-22,2023-06-28,2023-06-29,1,10,Late
+Building S,Plumbing / Drainage,Technician 08,May,2023-05-15,2023-05-21,2023-05-12,-9,13,On Time
+Building C,Compliance / Regulatory,Technician 06,February,2023-02-15,2023-02-21,2023-02-19,-2,10,On Time
+Building C,Mechanical / Utility Systems,Technician 02,March,2023-03-15,2023-03-21,2023-03-21,0,7,On Time
+Building F,General Facility Inspection,Technician 02,March,2023-03-01,2023-03-07,2023-03-15,8,13,Late
+Building B,Electrical / Lighting,Technician 02,February,2023-02-08,2023-02-14,2023-02-12,-2,109,On Time
+Building A,Compliance / Regulatory,Technician 01,February,2023-02-15,2023-02-21,2023-02-13,-8,9,On Time
+Building G,General Facility Inspection,Technician 08,June,2023-06-01,2023-06-07,2023-06-04,-3,4,On Time
+Building C,Structural / Building Envelope,Technician 03,March,2023-03-01,2023-03-07,2023-03-03,-4,8,On Time
+Building B,Structural / Building Envelope,Technician 02,March,2023-03-15,2023-03-21,2023-03-21,0,17,On Time
+Building Q,Structural / Building Envelope,Technician 07,May,2023-05-15,2023-05-21,2023-05-28,7,8,Late
+Building S,Mechanical / Utility Systems,Technician 03,April,2023-04-01,2023-04-07,2023-03-28,-10,6,On Time
+Building B,Plumbing / Drainage,Technician 01,June,2023-06-01,2023-06-07,2023-05-30,-8,4,On Time
+Building E,Structural / Building Envelope,Technician 01,May,2023-05-22,2023-05-28,2023-05-26,-2,138,On Time
+Building I,Structural / Building Envelope,Technician 04,March,2023-03-01,2023-03-07,2023-02-28,-7,95,On Time
+Building L,Structural / Building Envelope,Technician 06,March,2023-03-01,2023-03-07,2023-02-27,-8,70,On Time
+Building C,Structural / Building Envelope,Technician 02,June,2023-06-22,2023-06-28,2023-06-21,-7,11,On Time
+Building A,Vendor-Managed,Technician 08,May,2023-05-22,2023-05-28,2023-05-19,-9,5,On Time
+Building B,Structural / Building Envelope,Technician 07,June,2023-06-01,2023-06-07,2023-06-08,1,7,Late
+Building A,Structural / Building Envelope,Technician 07,January,2023-01-01,2023-01-07,2022-12-30,-8,9,On Time
+Building E,Structural / Building Envelope,Technician 02,May,2023-05-08,2023-05-14,2023-05-14,0,110,On Time
+Building A,Electrical / Lighting,Technician 01,April,2023-04-22,2023-04-28,2023-04-23,-5,18,On Time
+Building U,General Facility Inspection,Technician 07,January,2023-01-15,2023-01-21,2023-01-20,-1,10,On Time
+Building E,Structural / Building Envelope,Technician 02,April,2023-04-08,2023-04-14,2023-04-09,-5,11,On Time
+Building F,General Facility Inspection,Technician 04,April,2023-04-08,2023-04-14,2023-04-10,-4,7,On Time
+Building B,General Facility Inspection,Technician 06,January,2023-01-01,2023-01-07,2023-01-06,-1,71,On Time
+Building A,Electrical / Lighting,Technician 01,March,2023-03-15,2023-03-21,2023-03-25,4,12,Late
+Building C,Structural / Building Envelope,Technician 06,May,2023-05-08,2023-05-14,2023-05-13,-1,14,On Time
+Building A,Structural / Building Envelope,Technician 08,February,2023-02-15,2023-02-21,2023-03-05,12,14,Late
+Building A,Electrical / Lighting,Technician 05,March,2023-03-01,2023-03-07,2023-02-28,-7,100,On Time
+Building A,Structural / Building Envelope,Technician 03,March,2023-03-22,2023-03-28,2023-03-20,-8,13,On Time
+Building H,Mechanical / Utility Systems,Technician 07,March,2023-03-22,2023-03-28,2023-03-25,-3,10,On Time
+Building P,Compliance / Regulatory,Technician 04,June,2023-06-01,2023-06-07,2023-06-05,-2,13,On Time
+Building C,General Facility Inspection,Technician 05,May,2023-05-01,2023-05-07,2023-04-29,-8,7,On Time
+Building C,Structural / Building Envelope,Technician 06,January,2023-01-15,2023-01-21,2023-01-27,6,145,Late
+Building C,Structural / Building Envelope,Technician 05,June,2023-06-08,2023-06-14,2023-06-09,-5,43,On Time
+Building K,General Facility Inspection,Technician 02,May,2023-05-08,2023-05-14,2023-05-06,-8,4,On Time
+Building A,Electrical / Lighting,Technician 01,February,2023-02-01,2023-02-07,2023-02-02,-5,70,On Time
+Building J,Mechanical / Utility Systems,Technician 02,May,2023-05-08,2023-05-14,2023-05-10,-4,140,On Time
+Building E,Structural / Building Envelope,Technician 03,January,2023-01-22,2023-01-28,2023-01-25,-3,103,On Time
+Building B,Structural / Building Envelope,Technician 03,June,2023-06-01,2023-06-07,2023-06-04,-3,20,On Time
+Building D,Plumbing / Drainage,Technician 04,April,2023-04-08,2023-04-14,2023-04-05,-9,12,On Time
+Building C,Mechanical / Utility Systems,Technician 03,April,2023-04-22,2023-04-28,2023-04-22,-6,62,On Time
+Building G,General Facility Inspection,Technician 06,January,2023-01-01,2023-01-07,2022-12-28,-10,72,On Time
+Building D,Compliance / Regulatory,Technician 08,June,2023-06-15,2023-06-21,2023-06-11,-10,7,On Time
+Building G,General Facility Inspection,Technician 02,January,2023-01-22,2023-01-28,2023-01-26,-2,90,On Time
+Building D,Plumbing / Drainage,Technician 05,February,2023-02-22,2023-02-28,2023-02-24,-4,8,On Time
+Building C,General Facility Inspection,Technician 05,February,2023-02-15,2023-02-21,2023-02-11,-10,7,On Time
+Building B,Electrical / Lighting,Technician 04,May,2023-05-08,2023-05-14,2023-05-08,-6,4,On Time
+Building D,Plumbing / Drainage,Technician 01,February,2023-02-01,2023-02-07,2023-02-04,-3,8,On Time
+Building O,Electrical / Lighting,Technician 06,June,2023-06-08,2023-06-14,2023-06-06,-8,77,On Time
+Building E,Structural / Building Envelope,Technician 08,April,2023-04-22,2023-04-28,2023-04-25,-3,10,On Time
+Building B,General Facility Inspection,Technician 05,January,2023-01-01,2023-01-07,2022-12-30,-8,11,On Time
+Building C,Structural / Building Envelope,Technician 08,January,2023-01-15,2023-01-21,2023-01-21,0,137,On Time
+Building D,Plumbing / Drainage,Technician 09,January,2023-01-22,2023-01-28,2023-01-23,-5,13,On Time
+Building C,Structural / Building Envelope,Technician 02,April,2023-04-01,2023-04-07,2023-04-07,0,118,On Time
+Building A,Compliance / Regulatory,Technician 04,May,2023-05-08,2023-05-14,2023-05-11,-3,12,On Time
+Building N,Structural / Building Envelope,Technician 03,February,2023-02-01,2023-02-07,2023-02-04,-3,16,On Time
+Building A,Electrical / Lighting,Technician 09,May,2023-05-01,2023-05-07,2023-05-02,-5,7,On Time
+Building C,Mechanical / Utility Systems,Technician 01,January,2023-01-22,2023-01-28,2023-01-26,-2,9,On Time
+Building K,Structural / Building Envelope,Technician 03,May,2023-05-08,2023-05-14,2023-05-11,-3,9,On Time
+Building A,Electrical / Lighting,Technician 07,June,2023-06-01,2023-06-07,2023-06-05,-2,9,On Time
+Building B,Structural / Building Envelope,Technician 02,May,2023-05-15,2023-05-21,2023-05-22,1,103,Late
+Building C,General Facility Inspection,Technician 06,May,2023-05-15,2023-05-21,2023-05-16,-5,80,On Time
+Building A,Mechanical / Utility Systems,Technician 03,May,2023-05-01,2023-05-07,2023-04-29,-8,10,On Time
+Building B,General Facility Inspection,Technician 09,January,2023-01-01,2023-01-07,2023-01-02,-5,10,On Time
+Building B,Electrical / Lighting,Technician 07,February,2023-02-22,2023-02-28,2023-02-23,-5,11,On Time
+Building A,Compliance / Regulatory,Technician 02,January,2023-01-15,2023-01-21,2023-01-15,-6,14,On Time
+Building O,Electrical / Lighting,Technician 06,March,2023-03-01,2023-03-07,2023-03-07,0,150,On Time
+Building F,Structural / Building Envelope,Technician 02,May,2023-05-15,2023-05-21,2023-05-19,-2,10,On Time
+Building C,Structural / Building Envelope,Technician 04,April,2023-04-22,2023-04-28,2023-04-22,-6,11,On Time
+Building A,Electrical / Lighting,Technician 04,May,2023-05-15,2023-05-21,2023-05-23,2,4,Late
+Building D,Plumbing / Drainage,Technician 06,February,2023-02-15,2023-02-21,2023-02-14,-7,82,On Time
+Building B,Electrical / Lighting,Technician 01,May,2023-05-15,2023-05-21,2023-05-29,8,133,Late
+Building B,Plumbing / Drainage,Technician 02,February,2023-02-15,2023-02-21,2023-02-12,-9,10,On Time
+Building B,Structural / Building Envelope,Technician 05,February,2023-02-08,2023-02-14,2023-02-08,-6,7,On Time
+Building N,Structural / Building Envelope,Technician 04,May,2023-05-01,2023-05-07,2023-05-01,-6,9,On Time
+Building E,Structural / Building Envelope,Technician 03,June,2023-06-15,2023-06-21,2023-06-19,-2,9,On Time
+Building E,Structural / Building Envelope,Technician 01,April,2023-04-15,2023-04-21,2023-04-13,-8,13,On Time
+Building E,Structural / Building Envelope,Technician 02,January,2023-01-15,2023-01-21,2023-01-15,-6,148,On Time
+Building F,Structural / Building Envelope,Technician 07,April,2023-04-01,2023-04-07,2023-04-05,-2,121,On Time
+Building S,General Facility Inspection,Technician 01,January,2023-01-01,2023-01-07,2023-01-01,-6,115,On Time
+Building D,Plumbing / Drainage,Technician 03,May,2023-05-08,2023-05-14,2023-05-09,-5,13,On Time
+Building C,Mechanical / Utility Systems,Technician 08,May,2023-05-08,2023-05-14,2023-05-09,-5,8,On Time
+Building A,Mechanical / Utility Systems,Technician 01,February,2023-02-08,2023-02-14,2023-02-08,-6,81,On Time
+Building D,Plumbing / Drainage,Technician 05,January,2023-01-01,2023-01-07,2023-01-04,-3,10,On Time
+Building C,Structural / Building Envelope,Technician 02,February,2023-02-22,2023-02-28,2023-02-18,-10,90,On Time
+Building A,Structural / Building Envelope,Technician 07,June,2023-06-08,2023-06-14,2023-06-12,-2,9,On Time
+Building D,Plumbing / Drainage,Technician 05,March,2023-03-08,2023-03-14,2023-03-07,-7,44,On Time
+Building B,Structural / Building Envelope,Technician 07,May,2023-05-15,2023-05-21,2023-05-21,0,8,On Time
+Building B,Structural / Building Envelope,Technician 02,April,2023-04-01,2023-04-07,2023-04-06,-1,11,On Time
+Building G,Mechanical / Utility Systems,Technician 04,April,2023-04-08,2023-04-14,2023-04-20,6,14,Late
+Building R,Structural / Building Envelope,Technician 06,February,2023-02-15,2023-02-21,2023-03-01,8,11,Late
+Building A,Structural / Building Envelope,Technician 02,June,2023-06-22,2023-06-28,2023-06-22,-6,20,On Time
+Building T,Mechanical / Utility Systems,Technician 02,March,2023-03-15,2023-03-21,2023-03-17,-4,12,On Time
+Building B,Electrical / Lighting,Technician 01,April,2023-04-01,2023-04-07,2023-04-04,-3,82,On Time
+Building G,General Facility Inspection,Technician 08,May,2023-05-01,2023-05-07,2023-05-01,-6,103,On Time
+Building E,Structural / Building Envelope,Technician 05,April,2023-04-01,2023-04-07,2023-04-16,9,14,Late
+Building H,Plumbing / Drainage,Technician 04,June,2023-06-15,2023-06-21,2023-06-26,5,7,Late
+Building A,Electrical / Lighting,Technician 05,February,2023-02-22,2023-02-28,2023-03-14,14,7,Late
+Building I,Electrical / Lighting,Technician 04,March,2023-03-01,2023-03-07,2023-03-03,-4,6,On Time
+Building J,Mechanical / Utility Systems,Technician 03,March,2023-03-15,2023-03-21,2023-03-11,-10,114,On Time
+Building G,Plumbing / Drainage,Technician 03,March,2023-03-15,2023-03-21,2023-03-14,-7,11,On Time
+Building A,Electrical / Lighting,Technician 04,January,2023-01-01,2023-01-07,2023-01-06,-1,12,On Time
+Building C,Structural / Building Envelope,Technician 02,February,2023-02-22,2023-02-28,2023-02-23,-5,137,On Time
+Building B,Electrical / Lighting,Technician 07,February,2023-02-22,2023-02-28,2023-02-26,-2,97,On Time
+Building N,Electrical / Lighting,Technician 06,March,2023-03-01,2023-03-07,2023-03-16,9,8,Late
+Building V,General Facility Inspection,Technician 02,March,2023-03-01,2023-03-07,2023-02-25,-10,11,On Time
+Building G,Electrical / Lighting,Technician 04,April,2023-04-01,2023-04-07,2023-03-29,-9,15,On Time
+Building T,Mechanical / Utility Systems,Technician 01,April,2023-04-08,2023-04-14,2023-04-12,-2,96,On Time
+Building D,Plumbing / Drainage,Technician 09,March,2023-03-01,2023-03-07,2023-02-28,-7,137,On Time
+Building B,Structural / Building Envelope,Technician 07,March,2023-03-15,2023-03-21,2023-03-13,-8,18,On Time
+Building C,General Facility Inspection,Technician 08,February,2023-02-01,2023-02-07,2023-02-23,16,5,Late
+Building H,Mechanical / Utility Systems,Technician 02,April,2023-04-15,2023-04-21,2023-04-20,-1,12,On Time
+Building B,General Facility Inspection,Technician 01,March,2023-03-08,2023-03-14,2023-03-13,-1,50,On Time
+Building G,General Facility Inspection,Technician 02,January,2023-01-01,2023-01-07,2023-01-02,-5,49,On Time
+Building A,Mechanical / Utility Systems,Technician 01,March,2023-03-01,2023-03-07,2023-03-02,-5,11,On Time
+Building O,Electrical / Lighting,Technician 01,March,2023-03-01,2023-03-07,2023-03-02,-5,12,On Time
+Building F,General Facility Inspection,Technician 01,February,2023-02-22,2023-02-28,2023-02-26,-2,9,On Time
+Building C,Structural / Building Envelope,Technician 09,April,2023-04-01,2023-04-07,2023-04-06,-1,11,On Time
+Building C,Structural / Building Envelope,Technician 01,April,2023-04-15,2023-04-21,2023-04-21,0,12,On Time
+Building I,Electrical / Lighting,Technician 01,May,2023-05-15,2023-05-21,2023-05-28,7,118,Late
+Building I,General Facility Inspection,Technician 06,April,2023-04-01,2023-04-07,2023-04-12,5,10,Late
+Building F,General Facility Inspection,Technician 04,April,2023-04-01,2023-04-07,2023-04-03,-4,148,On Time
+Building P,Structural / Building Envelope,Technician 06,March,2023-03-08,2023-03-14,2023-03-07,-7,10,On Time
+Building E,Structural / Building Envelope,Technician 04,May,2023-05-22,2023-05-28,2023-05-28,0,9,On Time
+Building N,Structural / Building Envelope,Technician 07,April,2023-04-22,2023-04-28,2023-04-23,-5,13,On Time
+Building A,Structural / Building Envelope,Technician 04,March,2023-03-08,2023-03-14,2023-03-11,-3,7,On Time
+Building S,Plumbing / Drainage,Technician 04,April,2023-04-08,2023-04-14,2023-04-14,0,15,On Time
+Building A,Electrical / Lighting,Technician 05,March,2023-03-08,2023-03-14,2023-03-13,-1,77,On Time
+Building Q,Mechanical / Utility Systems,Technician 03,April,2023-04-22,2023-04-28,2023-04-20,-8,20,On Time
+Building C,Structural / Building Envelope,Technician 02,May,2023-05-08,2023-05-14,2023-05-05,-9,8,On Time
+Building A,Compliance / Regulatory,Technician 03,June,2023-06-22,2023-06-28,2023-06-20,-8,141,On Time
+Building T,Mechanical / Utility Systems,Technician 01,June,2023-06-22,2023-06-28,2023-06-27,-1,7,On Time
+Building B,Plumbing / Drainage,Technician 06,March,2023-03-08,2023-03-14,2023-03-13,-1,61,On Time
+Building B,Electrical / Lighting,Technician 02,April,2023-04-01,2023-04-07,2023-04-04,-3,6,On Time
+Building A,Electrical / Lighting,Technician 01,May,2023-05-15,2023-05-21,2023-05-21,0,10,On Time
+Building A,Electrical / Lighting,Technician 02,March,2023-03-22,2023-03-28,2023-03-28,0,7,On Time
+Building E,Structural / Building Envelope,Technician 07,May,2023-05-08,2023-05-14,2023-05-04,-10,13,On Time
+Building T,Structural / Building Envelope,Technician 02,March,2023-03-08,2023-03-14,2023-03-15,1,7,Late
+Building F,Structural / Building Envelope,Technician 05,January,2023-01-01,2023-01-07,2022-12-30,-8,9,On Time
+Building B,Structural / Building Envelope,Technician 07,January,2023-01-22,2023-01-28,2023-02-02,5,133,Late
+Building G,Plumbing / Drainage,Technician 01,May,2023-05-15,2023-05-21,2023-05-21,0,12,On Time
+Building B,General Facility Inspection,Technician 06,January,2023-01-08,2023-01-14,2023-01-19,5,4,Late
+Building P,Electrical / Lighting,Technician 02,February,2023-02-22,2023-02-28,2023-02-25,-3,4,On Time
+Building G,Mechanical / Utility Systems,Technician 02,March,2023-03-01,2023-03-07,2023-03-03,-4,11,On Time
+Building L,Structural / Building Envelope,Technician 05,February,2023-02-01,2023-02-07,2023-02-02,-5,147,On Time
+Building V,Structural / Building Envelope,Technician 08,March,2023-03-08,2023-03-14,2023-03-14,0,14,On Time
+Building Q,Mechanical / Utility Systems,Technician 02,May,2023-05-15,2023-05-21,2023-06-03,13,114,Late
+Building R,Structural / Building Envelope,Technician 04,January,2023-01-15,2023-01-21,2023-01-16,-5,14,On Time
+Building A,Electrical / Lighting,Technician 02,May,2023-05-15,2023-05-21,2023-05-22,1,68,Late
+Building E,Structural / Building Envelope,Technician 04,May,2023-05-15,2023-05-21,2023-05-21,0,17,On Time
+Building K,Structural / Building Envelope,Technician 04,March,2023-03-01,2023-03-07,2023-03-17,10,10,Late
+Building C,Structural / Building Envelope,Technician 04,February,2023-02-08,2023-02-14,2023-02-12,-2,13,On Time
+Building B,General Facility Inspection,Technician 04,April,2023-04-15,2023-04-21,2023-05-01,10,142,Late
+Building G,Mechanical / Utility Systems,Technician 01,January,2023-01-22,2023-01-28,2023-01-23,-5,11,On Time
+Building G,General Facility Inspection,Technician 05,March,2023-03-22,2023-03-28,2023-04-13,16,15,Late
+Building B,Structural / Building Envelope,Technician 05,June,2023-06-01,2023-06-07,2023-05-31,-7,79,On Time
+Building B,General Facility Inspection,Technician 05,June,2023-06-01,2023-06-07,2023-06-07,0,14,On Time
+Building O,Electrical / Lighting,Technician 01,May,2023-05-08,2023-05-14,2023-05-12,-2,115,On Time
+Building B,Electrical / Lighting,Technician 03,March,2023-03-01,2023-03-07,2023-03-04,-3,21,On Time
+Building P,Electrical / Lighting,Technician 03,April,2023-04-08,2023-04-14,2023-04-09,-5,13,On Time
+Building A,Compliance / Regulatory,Technician 01,May,2023-05-01,2023-05-07,2023-04-30,-7,102,On Time
+Building E,Structural / Building Envelope,Technician 02,March,2023-03-08,2023-03-14,2023-03-13,-1,13,On Time
+Building D,Electrical / Lighting,Technician 03,April,2023-04-01,2023-04-07,2023-04-04,-3,101,On Time
+Building E,Structural / Building Envelope,Technician 05,January,2023-01-08,2023-01-14,2023-01-07,-7,51,On Time
+Building F,Structural / Building Envelope,Technician 02,February,2023-02-01,2023-02-07,2023-02-05,-2,7,On Time
+Building E,Structural / Building Envelope,Technician 06,April,2023-04-01,2023-04-07,2023-03-29,-9,7,On Time
+Building F,General Facility Inspection,Technician 04,February,2023-02-08,2023-02-14,2023-02-11,-3,106,On Time
+Building A,Electrical / Lighting,Technician 06,February,2023-02-01,2023-02-07,2023-02-01,-6,93,On Time
+Building D,Electrical / Lighting,Technician 03,May,2023-05-15,2023-05-21,2023-05-11,-10,12,On Time
+Building D,Plumbing / Drainage,Technician 03,June,2023-06-01,2023-06-07,2023-06-10,3,10,Late
+Building E,Structural / Building Envelope,Technician 04,April,2023-04-01,2023-04-07,2023-04-10,3,5,Late
+Building H,Mechanical / Utility Systems,Technician 08,May,2023-05-08,2023-05-14,2023-05-12,-2,123,On Time
+Building M,Structural / Building Envelope,Technician 03,June,2023-06-08,2023-06-14,2023-06-13,-1,75,On Time
+Building G,Structural / Building Envelope,Technician 04,February,2023-02-01,2023-02-07,2023-02-07,0,5,On Time
+Building G,Electrical / Lighting,Technician 04,March,2023-03-15,2023-03-21,2023-03-18,-3,143,On Time
+Building B,Structural / Building Envelope,Technician 05,March,2023-03-01,2023-03-07,2023-03-03,-4,6,On Time
+Building A,Electrical / Lighting,Technician 01,January,2023-01-08,2023-01-14,2023-01-27,13,12,Late
+Building I,General Facility Inspection,Technician 03,May,2023-05-08,2023-05-14,2023-05-08,-6,85,On Time
+Building G,Structural / Building Envelope,Technician 03,March,2023-03-15,2023-03-21,2023-03-15,-6,70,On Time
+Building C,General Facility Inspection,Technician 08,March,2023-03-01,2023-03-07,2023-03-03,-4,9,On Time
+Building S,Mechanical / Utility Systems,Technician 03,February,2023-02-08,2023-02-14,2023-02-05,-9,9,On Time
+Building A,Electrical / Lighting,Technician 03,February,2023-02-15,2023-02-21,2023-03-05,12,7,Late
+Building B,Structural / Building Envelope,Technician 08,June,2023-06-15,2023-06-21,2023-06-18,-3,3,On Time
+Building N,Structural / Building Envelope,Technician 03,January,2023-01-08,2023-01-14,2023-01-12,-2,9,On Time
+Building B,Electrical / Lighting,Technician 01,February,2023-02-08,2023-02-14,2023-02-13,-1,8,On Time
+Building J,Mechanical / Utility Systems,Technician 02,February,2023-02-15,2023-02-21,2023-02-20,-1,6,On Time
+Building D,Plumbing / Drainage,Technician 01,March,2023-03-08,2023-03-14,2023-03-10,-4,44,On Time
+Building C,General Facility Inspection,Technician 01,April,2023-04-08,2023-04-14,2023-04-10,-4,11,On Time
+Building A,Compliance / Regulatory,Technician 03,March,2023-03-15,2023-03-21,2023-03-18,-3,23,On Time
+Building E,Mechanical / Utility Systems,Technician 06,January,2023-01-22,2023-01-28,2023-01-23,-5,9,On Time
+Building U,Vendor-Managed,Technician 05,February,2023-02-01,2023-02-07,2023-02-10,3,15,Late
+Building O,Mechanical / Utility Systems,Technician 01,May,2023-05-08,2023-05-14,2023-05-18,4,48,Late
+Building B,Electrical / Lighting,Technician 04,April,2023-04-15,2023-04-21,2023-04-16,-5,14,On Time
+Building E,Structural / Building Envelope,Technician 01,April,2023-04-15,2023-04-21,2023-04-21,0,97,On Time
+Building K,Structural / Building Envelope,Technician 08,April,2023-04-22,2023-04-28,2023-04-21,-7,11,On Time
+Building Q,Mechanical / Utility Systems,Technician 01,May,2023-05-01,2023-05-07,2023-05-15,8,4,Late
+Building C,Mechanical / Utility Systems,Technician 04,January,2023-01-08,2023-01-14,2023-01-16,2,77,Late
+Building F,General Facility Inspection,Technician 02,March,2023-03-22,2023-03-28,2023-03-25,-3,7,On Time
+Building D,Plumbing / Drainage,Technician 04,April,2023-04-01,2023-04-07,2023-04-03,-4,9,On Time
+Building A,Mechanical / Utility Systems,Technician 03,March,2023-03-22,2023-03-28,2023-03-20,-8,6,On Time
+Building E,Structural / Building Envelope,Technician 06,May,2023-05-01,2023-05-07,2023-05-17,10,7,Late
+Building B,General Facility Inspection,Technician 02,March,2023-03-15,2023-03-21,2023-03-20,-1,12,On Time
+Building U,Structural / Building Envelope,Technician 08,May,2023-05-22,2023-05-28,2023-06-13,16,8,Late
+Building A,Compliance / Regulatory,Technician 03,May,2023-05-22,2023-05-28,2023-05-31,3,144,Late
+Building D,Structural / Building Envelope,Technician 05,March,2023-03-22,2023-03-28,2023-03-30,2,8,Late
+Building L,Electrical / Lighting,Technician 07,June,2023-06-22,2023-06-28,2023-07-10,12,108,Late
+Building A,Electrical / Lighting,Technician 09,April,2023-04-22,2023-04-28,2023-04-20,-8,6,On Time
+Building U,Vendor-Managed,Technician 02,May,2023-05-22,2023-05-28,2023-06-04,7,3,Late
+Building C,General Facility Inspection,Technician 02,March,2023-03-15,2023-03-21,2023-03-18,-3,15,On Time
+Building V,General Facility Inspection,Technician 02,March,2023-03-15,2023-03-21,2023-03-15,-6,115,On Time
+Building R,General Facility Inspection,Technician 02,April,2023-04-15,2023-04-21,2023-05-01,10,10,Late
+Building D,Plumbing / Drainage,Technician 04,January,2023-01-08,2023-01-14,2023-01-10,-4,119,On Time
+Building B,Structural / Building Envelope,Technician 09,March,2023-03-01,2023-03-07,2023-03-03,-4,15,On Time
+Building C,General Facility Inspection,Technician 09,June,2023-06-22,2023-06-28,2023-06-18,-10,22,On Time
+Building G,Plumbing / Drainage,Technician 04,April,2023-04-15,2023-04-21,2023-04-16,-5,118,On Time
+Building B,Structural / Building Envelope,Technician 04,February,2023-02-08,2023-02-14,2023-02-10,-4,107,On Time
+Building F,Structural / Building Envelope,Technician 07,March,2023-03-22,2023-03-28,2023-03-20,-8,18,On Time
+Building F,Structural / Building Envelope,Technician 08,February,2023-02-22,2023-02-28,2023-03-13,13,15,Late
+Building B,Electrical / Lighting,Technician 02,January,2023-01-15,2023-01-21,2023-01-11,-10,10,On Time
+Building V,General Facility Inspection,Technician 04,June,2023-06-08,2023-06-14,2023-06-25,11,65,Late
+Building D,Plumbing / Drainage,Technician 06,March,2023-03-15,2023-03-21,2023-03-19,-2,100,On Time
+Building C,Compliance / Regulatory,Technician 02,March,2023-03-08,2023-03-14,2023-03-13,-1,12,On Time
+Building J,Mechanical / Utility Systems,Technician 03,April,2023-04-08,2023-04-14,2023-04-18,4,101,Late
+Building C,General Facility Inspection,Technician 09,January,2023-01-22,2023-01-28,2023-01-25,-3,95,On Time
+Building D,Plumbing / Drainage,Technician 09,February,2023-02-08,2023-02-14,2023-02-10,-4,95,On Time
+Building P,General Facility Inspection,Technician 08,May,2023-05-15,2023-05-21,2023-05-18,-3,135,On Time
+Building D,Electrical / Lighting,Technician 06,April,2023-04-22,2023-04-28,2023-04-26,-2,55,On Time
+Building A,Mechanical / Utility Systems,Technician 02,June,2023-06-08,2023-06-14,2023-06-11,-3,16,On Time
+Building G,Electrical / Lighting,Technician 02,April,2023-04-08,2023-04-14,2023-04-13,-1,127,On Time
+Building G,Electrical / Lighting,Technician 04,March,2023-03-01,2023-03-07,2023-03-03,-4,83,On Time
+Building B,General Facility Inspection,Technician 04,May,2023-05-22,2023-05-28,2023-05-24,-4,76,On Time
+Building A,Compliance / Regulatory,Technician 03,June,2023-06-08,2023-06-14,2023-06-19,5,136,Late
+Building A,Electrical / Lighting,Technician 04,May,2023-05-01,2023-05-07,2023-05-05,-2,10,On Time
+Building V,Electrical / Lighting,Technician 03,June,2023-06-08,2023-06-14,2023-06-22,8,9,Late
+Building A,Electrical / Lighting,Technician 05,May,2023-05-22,2023-05-28,2023-05-26,-2,5,On Time
+Building D,Mechanical / Utility Systems,Technician 02,May,2023-05-01,2023-05-07,2023-04-27,-10,16,On Time
+Building C,Structural / Building Envelope,Technician 02,January,2023-01-15,2023-01-21,2023-01-18,-3,9,On Time
+Building D,Plumbing / Drainage,Technician 01,May,2023-05-22,2023-05-28,2023-05-24,-4,10,On Time
+Building B,Electrical / Lighting,Technician 01,March,2023-03-15,2023-03-21,2023-03-20,-1,15,On Time
+Building B,Structural / Building Envelope,Technician 07,April,2023-04-01,2023-04-07,2023-04-02,-5,15,On Time
+Building P,Compliance / Regulatory,Technician 03,April,2023-04-15,2023-04-21,2023-04-16,-5,12,On Time
+Building H,Mechanical / Utility Systems,Technician 02,June,2023-06-15,2023-06-21,2023-06-29,8,78,Late
+Building H,Mechanical / Utility Systems,Technician 05,June,2023-06-01,2023-06-07,2023-06-14,7,6,Late
+Building C,Structural / Building Envelope,Technician 04,February,2023-02-22,2023-02-28,2023-02-20,-8,12,On Time
+Building H,Plumbing / Drainage,Technician 01,May,2023-05-08,2023-05-14,2023-05-09,-5,12,On Time
+Building B,Structural / Building Envelope,Technician 02,May,2023-05-01,2023-05-07,2023-05-03,-4,19,On Time
+Building E,Structural / Building Envelope,Technician 01,March,2023-03-01,2023-03-07,2023-03-06,-1,6,On Time
+Building B,Electrical / Lighting,Technician 04,January,2023-01-15,2023-01-21,2023-01-11,-10,75,On Time
+Building L,General Facility Inspection,Technician 02,January,2023-01-22,2023-01-28,2023-02-12,15,58,Late
+Building I,Plumbing / Drainage,Technician 01,May,2023-05-01,2023-05-07,2023-05-07,0,20,On Time
+Building Q,Structural / Building Envelope,Technician 01,March,2023-03-01,2023-03-07,2023-03-04,-3,4,On Time
+Building A,Structural / Building Envelope,Technician 04,June,2023-06-08,2023-06-14,2023-06-12,-2,7,On Time
+Building A,Electrical / Lighting,Technician 01,March,2023-03-22,2023-03-28,2023-03-29,1,67,Late
+Building B,General Facility Inspection,Technician 07,June,2023-06-08,2023-06-14,2023-06-09,-5,9,On Time
+Building C,Compliance / Regulatory,Technician 01,March,2023-03-01,2023-03-07,2023-02-26,-9,124,On Time
+Building B,General Facility Inspection,Technician 04,May,2023-05-15,2023-05-21,2023-05-12,-9,121,On Time
+Building G,General Facility Inspection,Technician 03,January,2023-01-22,2023-01-28,2023-01-22,-6,10,On Time
+Building N,Structural / Building Envelope,Technician 03,April,2023-04-08,2023-04-14,2023-04-07,-7,146,On Time
+Building F,General Facility Inspection,Technician 01,May,2023-05-22,2023-05-28,2023-05-27,-1,140,On Time
+Building F,General Facility Inspection,Technician 06,June,2023-06-22,2023-06-28,2023-06-19,-9,68,On Time
+Building N,Electrical / Lighting,Technician 07,May,2023-05-01,2023-05-07,2023-04-29,-8,13,On Time
+Building A,Compliance / Regulatory,Technician 01,January,2023-01-08,2023-01-14,2023-01-14,0,67,On Time
+Building A,Electrical / Lighting,Technician 01,March,2023-03-01,2023-03-07,2023-03-01,-6,10,On Time
+Building C,Structural / Building Envelope,Technician 07,January,2023-01-01,2023-01-07,2023-01-01,-6,11,On Time
+Building G,Mechanical / Utility Systems,Technician 04,January,2023-01-08,2023-01-14,2023-01-12,-2,76,On Time
+Building A,Mechanical / Utility Systems,Technician 01,April,2023-04-01,2023-04-07,2023-03-30,-8,96,On Time
+Building J,Mechanical / Utility Systems,Technician 02,May,2023-05-01,2023-05-07,2023-05-04,-3,146,On Time
+Building P,Structural / Building Envelope,Technician 04,May,2023-05-15,2023-05-21,2023-05-16,-5,16,On Time
+Building B,General Facility Inspection,Technician 05,May,2023-05-22,2023-05-28,2023-05-27,-1,16,On Time
+Building C,Structural / Building Envelope,Technician 04,May,2023-05-22,2023-05-28,2023-05-25,-3,146,On Time
+Building A,Structural / Building Envelope,Technician 08,May,2023-05-15,2023-05-21,2023-05-15,-6,13,On Time
+Building A,Electrical / Lighting,Technician 03,January,2023-01-15,2023-01-21,2023-01-23,2,9,Late
+Building A,Mechanical / Utility Systems,Technician 02,February,2023-02-15,2023-02-21,2023-02-21,0,7,On Time
+Building C,Mechanical / Utility Systems,Technician 03,April,2023-04-08,2023-04-14,2023-04-11,-3,12,On Time
+Building B,Electrical / Lighting,Technician 02,May,2023-05-01,2023-05-07,2023-05-05,-2,10,On Time
+Building B,Electrical / Lighting,Technician 02,January,2023-01-22,2023-01-28,2023-02-09,12,11,Late
+Building A,Electrical / Lighting,Technician 01,April,2023-04-08,2023-04-14,2023-04-06,-8,109,On Time
+Building A,Mechanical / Utility Systems,Technician 02,April,2023-04-22,2023-04-28,2023-05-07,9,9,Late
+Building S,Mechanical / Utility Systems,Technician 05,January,2023-01-15,2023-01-21,2023-01-15,-6,22,On Time
+Building U,Structural / Building Envelope,Technician 01,March,2023-03-15,2023-03-21,2023-03-26,5,16,Late
+Building S,General Facility Inspection,Technician 03,June,2023-06-08,2023-06-14,2023-06-10,-4,10,On Time
+Building C,Mechanical / Utility Systems,Technician 04,April,2023-04-08,2023-04-14,2023-04-14,0,5,On Time
+Building O,Electrical / Lighting,Technician 04,February,2023-02-22,2023-02-28,2023-02-28,0,12,On Time
+Building A,Electrical / Lighting,Technician 06,May,2023-05-08,2023-05-14,2023-05-10,-4,12,On Time
+Building A,Electrical / Lighting,Technician 06,March,2023-03-15,2023-03-21,2023-03-17,-4,12,On Time
+Building A,Mechanical / Utility Systems,Technician 05,May,2023-05-01,2023-05-07,2023-05-05,-2,12,On Time
+Building P,Structural / Building Envelope,Technician 01,February,2023-02-22,2023-02-28,2023-02-21,-7,7,On Time
+Building G,General Facility Inspection,Technician 03,April,2023-04-08,2023-04-14,2023-04-24,10,11,Late
+Building E,Structural / Building Envelope,Technician 04,March,2023-03-22,2023-03-28,2023-04-11,14,141,Late
+Building A,Compliance / Regulatory,Technician 02,February,2023-02-08,2023-02-14,2023-02-11,-3,4,On Time
+Building D,Plumbing / Drainage,Technician 01,June,2023-06-22,2023-06-28,2023-06-24,-4,8,On Time
+Building U,Mechanical / Utility Systems,Technician 02,February,2023-02-08,2023-02-14,2023-02-28,14,7,Late
+Building E,Structural / Building Envelope,Technician 03,January,2023-01-22,2023-01-28,2023-02-06,9,9,Late
+Building D,Plumbing / Drainage,Technician 03,March,2023-03-01,2023-03-07,2023-03-06,-1,8,On Time
+Building B,General Facility Inspection,Technician 01,May,2023-05-08,2023-05-14,2023-05-07,-7,14,On Time
+Building B,Electrical / Lighting,Technician 06,May,2023-05-22,2023-05-28,2023-05-22,-6,9,On Time
+Building C,Structural / Building Envelope,Technician 08,June,2023-06-08,2023-06-14,2023-06-06,-8,7,On Time
+Building C,General Facility Inspection,Technician 02,February,2023-02-08,2023-02-14,2023-02-14,0,12,On Time
+Building Q,Structural / Building Envelope,Technician 08,March,2023-03-01,2023-03-07,2023-03-09,2,5,Late
+Building B,Electrical / Lighting,Technician 01,February,2023-02-22,2023-02-28,2023-03-10,10,1,Late
+Building A,Structural / Building Envelope,Technician 08,April,2023-04-08,2023-04-14,2023-04-06,-8,13,On Time
+Building B,Structural / Building Envelope,Technician 08,June,2023-06-01,2023-06-07,2023-05-29,-9,63,On Time
+Building C,General Facility Inspection,Technician 01,May,2023-05-01,2023-05-07,2023-04-28,-9,6,On Time
+Building R,Vendor-Managed,Technician 06,April,2023-04-08,2023-04-14,2023-04-13,-1,6,On Time
+Building Q,Mechanical / Utility Systems,Technician 09,March,2023-03-01,2023-03-07,2023-03-08,1,11,Late
+Building C,Structural / Building Envelope,Technician 08,June,2023-06-08,2023-06-14,2023-06-04,-10,12,On Time
+Building U,Mechanical / Utility Systems,Technician 09,March,2023-03-08,2023-03-14,2023-03-25,11,9,Late
+Building K,Structural / Building Envelope,Technician 04,February,2023-02-22,2023-02-28,2023-03-11,11,11,Late
+Building E,Structural / Building Envelope,Technician 01,March,2023-03-01,2023-03-07,2023-03-03,-4,6,On Time
+Building B,Plumbing / Drainage,Technician 07,January,2023-01-01,2023-01-07,2023-01-05,-2,4,On Time
+Building F,Structural / Building Envelope,Technician 04,February,2023-02-01,2023-02-07,2023-01-29,-9,13,On Time
+Building F,Structural / Building Envelope,Technician 04,January,2023-01-22,2023-01-28,2023-02-01,4,20,Late
+Building R,Structural / Building Envelope,Technician 03,March,2023-03-01,2023-03-07,2023-03-18,11,16,Late
+Building T,Structural / Building Envelope,Technician 04,April,2023-04-15,2023-04-21,2023-05-01,10,10,Late
+Building A,Structural / Building Envelope,Technician 01,March,2023-03-01,2023-03-07,2023-03-04,-3,12,On Time
+Building B,Structural / Building Envelope,Technician 05,March,2023-03-08,2023-03-14,2023-03-12,-2,14,On Time
+Building A,Compliance / Regulatory,Technician 01,June,2023-06-15,2023-06-21,2023-06-12,-9,6,On Time
+Building U,General Facility Inspection,Technician 05,May,2023-05-01,2023-05-07,2023-05-05,-2,11,On Time
+Building D,Plumbing / Drainage,Technician 07,April,2023-04-22,2023-04-28,2023-04-24,-4,11,On Time
+Building G,Mechanical / Utility Systems,Technician 03,February,2023-02-15,2023-02-21,2023-02-21,0,15,On Time
+Building E,Mechanical / Utility Systems,Technician 03,June,2023-06-08,2023-06-14,2023-06-05,-9,55,On Time
+Building F,General Facility Inspection,Technician 02,February,2023-02-08,2023-02-14,2023-02-09,-5,11,On Time
+Building L,Plumbing / Drainage,Technician 09,March,2023-03-08,2023-03-14,2023-03-13,-1,7,On Time
+Building N,Electrical / Lighting,Technician 05,June,2023-06-15,2023-06-21,2023-06-19,-2,83,On Time
+Building B,Structural / Building Envelope,Technician 03,April,2023-04-08,2023-04-14,2023-04-06,-8,6,On Time
+Building B,Structural / Building Envelope,Technician 01,May,2023-05-15,2023-05-21,2023-05-14,-7,8,On Time
+Building J,Structural / Building Envelope,Technician 02,April,2023-04-08,2023-04-14,2023-04-10,-4,14,On Time
+Building C,Structural / Building Envelope,Technician 03,April,2023-04-15,2023-04-21,2023-04-17,-4,7,On Time
+Building B,Electrical / Lighting,Technician 08,February,2023-02-15,2023-02-21,2023-02-18,-3,74,On Time
+Building A,Structural / Building Envelope,Technician 05,February,2023-02-08,2023-02-14,2023-02-11,-3,13,On Time
+Building P,Mechanical / Utility Systems,Technician 02,March,2023-03-15,2023-03-21,2023-03-13,-8,60,On Time
+Building B,General Facility Inspection,Technician 07,February,2023-02-22,2023-02-28,2023-02-26,-2,16,On Time
+Building F,Vendor-Managed,Technician 03,May,2023-05-15,2023-05-21,2023-05-31,10,15,Late
+Building U,General Facility Inspection,Technician 07,February,2023-02-15,2023-02-21,2023-03-09,16,141,Late
+Building I,General Facility Inspection,Technician 02,April,2023-04-15,2023-04-21,2023-05-01,10,95,Late
+Building C,Structural / Building Envelope,Technician 04,May,2023-05-22,2023-05-28,2023-05-19,-9,75,On Time
+Building A,Compliance / Regulatory,Technician 08,May,2023-05-15,2023-05-21,2023-05-15,-6,82,On Time
+Building A,Compliance / Regulatory,Technician 02,March,2023-03-22,2023-03-28,2023-03-29,1,8,Late
+Building A,Electrical / Lighting,Technician 05,March,2023-03-15,2023-03-21,2023-03-13,-8,10,On Time
+Building H,Electrical / Lighting,Technician 09,June,2023-06-15,2023-06-21,2023-06-23,2,118,Late
+Building T,Mechanical / Utility Systems,Technician 01,April,2023-04-15,2023-04-21,2023-04-22,1,11,Late
+Building B,Electrical / Lighting,Technician 01,May,2023-05-15,2023-05-21,2023-05-21,0,13,On Time
+Building D,Plumbing / Drainage,Technician 05,June,2023-06-01,2023-06-07,2023-06-02,-5,13,On Time
+Building A,Structural / Building Envelope,Technician 02,May,2023-05-15,2023-05-21,2023-05-28,7,8,Late
+Building B,Electrical / Lighting,Technician 01,February,2023-02-22,2023-02-28,2023-02-21,-7,83,On Time
+Building K,Structural / Building Envelope,Technician 03,April,2023-04-08,2023-04-14,2023-04-07,-7,10,On Time
+Building L,Plumbing / Drainage,Technician 05,January,2023-01-01,2023-01-07,2023-01-05,-2,72,On Time
+Building S,Plumbing / Drainage,Technician 02,April,2023-04-15,2023-04-21,2023-04-18,-3,112,On Time
+Building C,General Facility Inspection,Technician 02,June,2023-06-15,2023-06-21,2023-06-13,-8,4,On Time
+Building G,Electrical / Lighting,Technician 07,April,2023-04-01,2023-04-07,2023-03-31,-7,7,On Time
+Building C,Structural / Building Envelope,Technician 03,March,2023-03-01,2023-03-07,2023-03-14,7,14,Late
+Building A,Structural / Building Envelope,Technician 07,January,2023-01-15,2023-01-21,2023-01-11,-10,59,On Time
+Building C,Mechanical / Utility Systems,Technician 03,June,2023-06-01,2023-06-07,2023-06-07,0,16,On Time
+Building Q,Structural / Building Envelope,Technician 08,January,2023-01-22,2023-01-28,2023-01-26,-2,8,On Time
+Building S,Mechanical / Utility Systems,Technician 04,January,2023-01-01,2023-01-07,2023-01-05,-2,14,On Time
+Building L,General Facility Inspection,Technician 01,February,2023-02-08,2023-02-14,2023-02-16,2,7,Late
+Building D,Electrical / Lighting,Technician 07,January,2023-01-15,2023-01-21,2023-01-18,-3,9,On Time
+Building G,Mechanical / Utility Systems,Technician 03,March,2023-03-01,2023-03-07,2023-02-28,-7,12,On Time
+Building J,Mechanical / Utility Systems,Technician 01,April,2023-04-15,2023-04-21,2023-04-14,-7,125,On Time
+Building A,Electrical / Lighting,Technician 01,March,2023-03-01,2023-03-07,2023-03-02,-5,99,On Time
+Building P,Compliance / Regulatory,Technician 05,January,2023-01-08,2023-01-14,2023-01-04,-10,11,On Time
+Building B,General Facility Inspection,Technician 01,January,2023-01-22,2023-01-28,2023-01-23,-5,16,On Time
+Building A,Compliance / Regulatory,Technician 02,March,2023-03-22,2023-03-28,2023-03-25,-3,12,On Time
+Building B,Electrical / Lighting,Technician 01,January,2023-01-01,2023-01-07,2023-01-21,14,5,Late
+Building N,Electrical / Lighting,Technician 03,May,2023-05-01,2023-05-07,2023-04-29,-8,6,On Time
+Building M,General Facility Inspection,Technician 03,February,2023-02-22,2023-02-28,2023-02-25,-3,128,On Time
+Building C,Structural / Building Envelope,Technician 04,March,2023-03-08,2023-03-14,2023-03-09,-5,135,On Time
+Building B,General Facility Inspection,Technician 02,March,2023-03-08,2023-03-14,2023-03-23,9,72,Late
+Building C,General Facility Inspection,Technician 01,March,2023-03-08,2023-03-14,2023-03-30,16,10,Late
+Building A,Electrical / Lighting,Technician 04,January,2023-01-08,2023-01-14,2023-01-29,15,19,Late
+Building A,Vendor-Managed,Technician 03,January,2023-01-22,2023-01-28,2023-02-02,5,16,Late
+Building K,Mechanical / Utility Systems,Technician 04,May,2023-05-01,2023-05-07,2023-05-05,-2,12,On Time
+Building L,Structural / Building Envelope,Technician 01,January,2023-01-08,2023-01-14,2023-01-12,-2,78,On Time
+Building I,Electrical / Lighting,Technician 01,March,2023-03-15,2023-03-21,2023-03-28,7,9,Late
+Building B,Electrical / Lighting,Technician 02,March,2023-03-15,2023-03-21,2023-03-12,-9,10,On Time
+Building Q,Mechanical / Utility Systems,Technician 03,March,2023-03-22,2023-03-28,2023-03-20,-8,84,On Time
+Building E,Structural / Building Envelope,Technician 03,March,2023-03-22,2023-03-28,2023-03-28,0,8,On Time
+Building A,Structural / Building Envelope,Technician 06,May,2023-05-15,2023-05-21,2023-05-22,1,142,Late
+Building B,Structural / Building Envelope,Technician 03,May,2023-05-15,2023-05-21,2023-05-18,-3,15,On Time
+Building Q,Structural / Building Envelope,Technician 04,February,2023-02-01,2023-02-07,2023-02-23,16,13,Late
+Building B,General Facility Inspection,Technician 04,March,2023-03-01,2023-03-07,2023-03-18,11,6,Late
+Building B,Structural / Building Envelope,Technician 01,February,2023-02-15,2023-02-21,2023-02-17,-4,13,On Time
+Building H,Mechanical / Utility Systems,Technician 03,March,2023-03-22,2023-03-28,2023-04-09,12,12,Late
+Building V,Electrical / Lighting,Technician 02,April,2023-04-15,2023-04-21,2023-04-16,-5,15,On Time
+Building B,Structural / Building Envelope,Technician 03,February,2023-02-08,2023-02-14,2023-02-04,-10,122,On Time
+Building G,Mechanical / Utility Systems,Technician 01,March,2023-03-15,2023-03-21,2023-03-13,-8,7,On Time
+Building L,Structural / Building Envelope,Technician 06,June,2023-06-15,2023-06-21,2023-06-28,7,6,Late
+Building B,Electrical / Lighting,Technician 08,January,2023-01-15,2023-01-21,2023-01-13,-8,42,On Time
+Building U,Vendor-Managed,Technician 01,March,2023-03-01,2023-03-07,2023-03-12,5,1,Late
+Building A,Structural / Building Envelope,Technician 04,May,2023-05-01,2023-05-07,2023-05-02,-5,104,On Time
+Building A,Electrical / Lighting,Technician 06,February,2023-02-01,2023-02-07,2023-02-05,-2,4,On Time
+Building V,General Facility Inspection,Technician 02,January,2023-01-15,2023-01-21,2023-01-29,8,9,Late
+Building N,Structural / Building Envelope,Technician 06,February,2023-02-22,2023-02-28,2023-02-23,-5,15,On Time
+Building A,Mechanical / Utility Systems,Technician 04,June,2023-06-01,2023-06-07,2023-06-02,-5,58,On Time
+Building J,Mechanical / Utility Systems,Technician 08,January,2023-01-08,2023-01-14,2023-01-26,12,11,Late
+Building A,Mechanical / Utility Systems,Technician 09,February,2023-02-15,2023-02-21,2023-02-11,-10,10,On Time
+Building N,Structural / Building Envelope,Technician 01,January,2023-01-01,2023-01-07,2023-01-02,-5,8,On Time
+Building P,Electrical / Lighting,Technician 03,January,2023-01-15,2023-01-21,2023-01-15,-6,9,On Time
+Building B,Electrical / Lighting,Technician 04,April,2023-04-01,2023-04-07,2023-03-30,-8,18,On Time
+Building E,Structural / Building Envelope,Technician 01,February,2023-02-22,2023-02-28,2023-02-24,-4,7,On Time
+Building B,Electrical / Lighting,Technician 02,April,2023-04-01,2023-04-07,2023-04-06,-1,52,On Time
+Building N,Electrical / Lighting,Technician 09,April,2023-04-22,2023-04-28,2023-04-23,-5,12,On Time
+Building B,Electrical / Lighting,Technician 01,May,2023-05-08,2023-05-14,2023-05-08,-6,10,On Time
+Building B,Electrical / Lighting,Technician 03,January,2023-01-15,2023-01-21,2023-02-01,11,7,Late
+Building G,Mechanical / Utility Systems,Technician 07,May,2023-05-15,2023-05-21,2023-05-18,-3,59,On Time
+Building T,Mechanical / Utility Systems,Technician 02,April,2023-04-08,2023-04-14,2023-04-20,6,66,Late
+Building O,Electrical / Lighting,Technician 03,February,2023-02-15,2023-02-21,2023-02-21,0,4,On Time
+Building O,Electrical / Lighting,Technician 09,May,2023-05-15,2023-05-21,2023-05-12,-9,147,On Time
+Building B,Electrical / Lighting,Technician 03,May,2023-05-01,2023-05-07,2023-04-28,-9,18,On Time
+Building N,Structural / Building Envelope,Technician 01,February,2023-02-22,2023-02-28,2023-02-27,-1,9,On Time
+Building E,Structural / Building Envelope,Technician 01,June,2023-06-01,2023-06-07,2023-06-05,-2,11,On Time
+Building F,Structural / Building Envelope,Technician 08,March,2023-03-22,2023-03-28,2023-03-28,0,125,On Time
+Building S,Mechanical / Utility Systems,Technician 02,April,2023-04-08,2023-04-14,2023-04-06,-8,10,On Time
+Building A,Electrical / Lighting,Technician 03,June,2023-06-15,2023-06-21,2023-06-12,-9,75,On Time
+Building A,Mechanical / Utility Systems,Technician 01,March,2023-03-01,2023-03-07,2023-02-26,-9,16,On Time
+Building A,Structural / Building Envelope,Technician 03,May,2023-05-22,2023-05-28,2023-05-19,-9,67,On Time
+Building P,General Facility Inspection,Technician 08,March,2023-03-08,2023-03-14,2023-03-04,-10,121,On Time
+Building M,General Facility Inspection,Technician 03,May,2023-05-22,2023-05-28,2023-05-18,-10,13,On Time
+Building E,Structural / Building Envelope,Technician 09,April,2023-04-15,2023-04-21,2023-04-15,-6,10,On Time
+Building A,Structural / Building Envelope,Technician 02,February,2023-02-15,2023-02-21,2023-02-17,-4,18,On Time
+Building B,Electrical / Lighting,Technician 03,March,2023-03-22,2023-03-28,2023-04-04,7,7,Late
+Building C,Structural / Building Envelope,Technician 07,March,2023-03-22,2023-03-28,2023-03-26,-2,71,On Time
+Building K,Mechanical / Utility Systems,Technician 03,January,2023-01-08,2023-01-14,2023-01-12,-2,11,On Time
+Building G,Plumbing / Drainage,Technician 02,January,2023-01-01,2023-01-07,2023-01-02,-5,13,On Time
+Building D,Plumbing / Drainage,Technician 07,March,2023-03-15,2023-03-21,2023-03-21,0,57,On Time
+Building N,Structural / Building Envelope,Technician 03,January,2023-01-08,2023-01-14,2023-01-12,-2,14,On Time
+Building D,Electrical / Lighting,Technician 04,February,2023-02-01,2023-02-07,2023-01-29,-9,7,On Time
+Building F,General Facility Inspection,Technician 09,May,2023-05-01,2023-05-07,2023-04-27,-10,8,On Time
+Building B,General Facility Inspection,Technician 01,May,2023-05-01,2023-05-07,2023-04-27,-10,114,On Time
+Building N,Structural / Building Envelope,Technician 02,May,2023-05-22,2023-05-28,2023-05-24,-4,11,On Time
+Building D,Plumbing / Drainage,Technician 01,March,2023-03-22,2023-03-28,2023-03-18,-10,9,On Time
+Building Q,Mechanical / Utility Systems,Technician 03,June,2023-06-15,2023-06-21,2023-06-19,-2,12,On Time
+Building G,Mechanical / Utility Systems,Technician 01,April,2023-04-01,2023-04-07,2023-03-31,-7,8,On Time
+Building V,General Facility Inspection,Technician 05,February,2023-02-22,2023-02-28,2023-02-19,-9,8,On Time
+Building J,Mechanical / Utility Systems,Technician 01,February,2023-02-01,2023-02-07,2023-02-07,0,13,On Time
+Building U,Mechanical / Utility Systems,Technician 05,May,2023-05-15,2023-05-21,2023-05-29,8,11,Late
+Building B,Electrical / Lighting,Technician 02,February,2023-02-15,2023-02-21,2023-02-13,-8,52,On Time
+Building O,Electrical / Lighting,Technician 02,March,2023-03-15,2023-03-21,2023-03-12,-9,10,On Time
+Building C,Structural / Building Envelope,Technician 02,June,2023-06-08,2023-06-14,2023-06-08,-6,11,On Time
+Building D,Electrical / Lighting,Technician 05,January,2023-01-08,2023-01-14,2023-01-14,0,18,On Time
+Building T,Plumbing / Drainage,Technician 03,January,2023-01-15,2023-01-21,2023-01-22,1,12,Late
+Building C,General Facility Inspection,Technician 02,June,2023-06-08,2023-06-14,2023-06-12,-2,3,On Time
+Building B,General Facility Inspection,Technician 07,April,2023-04-01,2023-04-07,2023-04-03,-4,9,On Time
+Building B,General Facility Inspection,Technician 04,February,2023-02-01,2023-02-07,2023-02-06,-1,8,On Time
+Building A,Electrical / Lighting,Technician 02,June,2023-06-01,2023-06-07,2023-06-03,-4,12,On Time
+Building P,Structural / Building Envelope,Technician 07,May,2023-05-08,2023-05-14,2023-05-04,-10,70,On Time
+Building D,Mechanical / Utility Systems,Technician 02,April,2023-04-08,2023-04-14,2023-04-04,-10,13,On Time
+Building A,Electrical / Lighting,Technician 01,April,2023-04-01,2023-04-07,2023-04-14,7,12,Late
+Building B,Electrical / Lighting,Technician 03,February,2023-02-01,2023-02-07,2023-01-30,-8,12,On Time
+Building A,Electrical / Lighting,Technician 01,January,2023-01-22,2023-01-28,2023-01-20,-8,1,On Time
+Building E,Structural / Building Envelope,Technician 02,April,2023-04-15,2023-04-21,2023-04-17,-4,11,On Time
+Building O,Electrical / Lighting,Technician 05,February,2023-02-08,2023-02-14,2023-02-05,-9,89,On Time
+Building J,Mechanical / Utility Systems,Technician 01,April,2023-04-22,2023-04-28,2023-04-26,-2,17,On Time
+Building A,Electrical / Lighting,Technician 06,May,2023-05-01,2023-05-07,2023-05-07,0,67,On Time
+Building C,Mechanical / Utility Systems,Technician 08,January,2023-01-08,2023-01-14,2023-01-10,-4,18,On Time
+Building C,Structural / Building Envelope,Technician 04,April,2023-04-15,2023-04-21,2023-04-18,-3,10,On Time
+Building A,Mechanical / Utility Systems,Technician 05,February,2023-02-01,2023-02-07,2023-01-30,-8,9,On Time
+Building D,Plumbing / Drainage,Technician 05,May,2023-05-01,2023-05-07,2023-04-29,-8,8,On Time
+Building E,Structural / Building Envelope,Technician 09,February,2023-02-08,2023-02-14,2023-02-05,-9,115,On Time
+Building G,General Facility Inspection,Technician 02,April,2023-04-22,2023-04-28,2023-04-25,-3,18,On Time
+Building B,Electrical / Lighting,Technician 01,April,2023-04-15,2023-04-21,2023-04-15,-6,6,On Time
+Building J,Mechanical / Utility Systems,Technician 03,March,2023-03-01,2023-03-07,2023-02-25,-10,12,On Time
+Building H,Plumbing / Drainage,Technician 04,April,2023-04-01,2023-04-07,2023-03-30,-8,8,On Time
+Building F,Vendor-Managed,Technician 01,May,2023-05-22,2023-05-28,2023-06-12,15,10,Late
+Building F,General Facility Inspection,Technician 04,April,2023-04-22,2023-04-28,2023-04-27,-1,10,On Time
+Building F,Structural / Building Envelope,Technician 01,May,2023-05-08,2023-05-14,2023-05-23,9,11,Late
+Building A,Structural / Building Envelope,Technician 08,June,2023-06-15,2023-06-21,2023-06-11,-10,7,On Time
+Building I,General Facility Inspection,Technician 02,March,2023-03-01,2023-03-07,2023-03-20,13,21,Late
+Building F,General Facility Inspection,Technician 01,April,2023-04-15,2023-04-21,2023-04-17,-4,75,On Time
+Building F,Structural / Building Envelope,Technician 01,January,2023-01-22,2023-01-28,2023-01-31,3,11,Late
+Building A,Electrical / Lighting,Technician 02,May,2023-05-15,2023-05-21,2023-05-16,-5,7,On Time
+Building V,Structural / Building Envelope,Technician 02,April,2023-04-08,2023-04-14,2023-04-08,-6,8,On Time
+Building C,Mechanical / Utility Systems,Technician 01,March,2023-03-22,2023-03-28,2023-03-23,-5,85,On Time
+Building D,Plumbing / Drainage,Technician 02,January,2023-01-22,2023-01-28,2023-01-24,-4,8,On Time
+Building C,Mechanical / Utility Systems,Technician 01,June,2023-06-15,2023-06-21,2023-06-14,-7,15,On Time
+Building Q,Mechanical / Utility Systems,Technician 03,March,2023-03-08,2023-03-14,2023-03-05,-9,70,On Time
+Building I,Electrical / Lighting,Technician 03,April,2023-04-15,2023-04-21,2023-04-11,-10,7,On Time
+Building F,General Facility Inspection,Technician 02,February,2023-02-08,2023-02-14,2023-02-06,-8,7,On Time
+Building B,Structural / Building Envelope,Technician 02,June,2023-06-22,2023-06-28,2023-06-27,-1,48,On Time
+Building F,Structural / Building Envelope,Technician 01,February,2023-02-08,2023-02-14,2023-02-28,14,87,Late
+Building V,General Facility Inspection,Technician 01,February,2023-02-01,2023-02-07,2023-02-12,5,12,Late
+Building B,General Facility Inspection,Technician 02,May,2023-05-08,2023-05-14,2023-05-26,12,2,Late
+Building C,Mechanical / Utility Systems,Technician 05,June,2023-06-22,2023-06-28,2023-07-12,14,91,Late
+Building E,Structural / Building Envelope,Technician 09,February,2023-02-01,2023-02-07,2023-02-16,9,10,Late
+Building A,Mechanical / Utility Systems,Technician 08,March,2023-03-08,2023-03-14,2023-03-05,-9,6,On Time
+Building C,Mechanical / Utility Systems,Technician 03,May,2023-05-15,2023-05-21,2023-05-11,-10,5,On Time
+Building B,General Facility Inspection,Technician 04,May,2023-05-15,2023-05-21,2023-05-14,-7,7,On Time
+Building C,Mechanical / Utility Systems,Technician 02,March,2023-03-15,2023-03-21,2023-03-12,-9,17,On Time
+Building A,Electrical / Lighting,Technician 06,April,2023-04-08,2023-04-14,2023-04-07,-7,52,On Time
+Building C,Structural / Building Envelope,Technician 06,May,2023-05-22,2023-05-28,2023-05-21,-7,9,On Time
+Building C,Mechanical / Utility Systems,Technician 07,May,2023-05-22,2023-05-28,2023-05-21,-7,5,On Time
+Building B,Structural / Building Envelope,Technician 07,May,2023-05-15,2023-05-21,2023-05-14,-7,7,On Time
+Building A,Structural / Building Envelope,Technician 03,April,2023-04-22,2023-04-28,2023-04-27,-1,11,On Time
+Building A,Electrical / Lighting,Technician 06,January,2023-01-15,2023-01-21,2023-01-16,-5,13,On Time
+Building B,Electrical / Lighting,Technician 06,June,2023-06-01,2023-06-07,2023-05-29,-9,123,On Time
+Building F,Structural / Building Envelope,Technician 02,May,2023-05-08,2023-05-14,2023-05-13,-1,12,On Time
+Building E,Structural / Building Envelope,Technician 08,May,2023-05-08,2023-05-14,2023-05-07,-7,5,On Time
+Building S,General Facility Inspection,Technician 01,January,2023-01-08,2023-01-14,2023-01-11,-3,109,On Time
+Building D,Plumbing / Drainage,Technician 09,February,2023-02-08,2023-02-14,2023-02-09,-5,1,On Time
+Building E,Structural / Building Envelope,Technician 06,May,2023-05-15,2023-05-21,2023-05-16,-5,45,On Time
+Building G,General Facility Inspection,Technician 01,January,2023-01-01,2023-01-07,2022-12-28,-10,106,On Time
+Building J,Mechanical / Utility Systems,Technician 04,June,2023-06-15,2023-06-21,2023-06-14,-7,5,On Time
+Building C,Structural / Building Envelope,Technician 01,March,2023-03-15,2023-03-21,2023-03-15,-6,8,On Time
+Building E,Structural / Building Envelope,Technician 06,May,2023-05-01,2023-05-07,2023-04-30,-7,11,On Time
+Building B,Electrical / Lighting,Technician 06,June,2023-06-15,2023-06-21,2023-06-19,-2,14,On Time
+Building D,Electrical / Lighting,Technician 04,March,2023-03-01,2023-03-07,2023-03-17,10,9,Late
+Building H,Mechanical / Utility Systems,Technician 07,March,2023-03-15,2023-03-21,2023-03-11,-10,15,On Time
+Building B,Electrical / Lighting,Technician 01,April,2023-04-15,2023-04-21,2023-04-18,-3,64,On Time
+Building G,Mechanical / Utility Systems,Technician 02,April,2023-04-22,2023-04-28,2023-04-26,-2,11,On Time
+Building J,Mechanical / Utility Systems,Technician 03,March,2023-03-08,2023-03-14,2023-03-12,-2,6,On Time
+Building A,Electrical / Lighting,Technician 01,April,2023-04-01,2023-04-07,2023-03-31,-7,9,On Time
+Building L,Plumbing / Drainage,Technician 03,June,2023-06-15,2023-06-21,2023-07-01,10,8,Late
+Building B,Electrical / Lighting,Technician 02,March,2023-03-15,2023-03-21,2023-04-06,16,9,Late
+Building E,Structural / Building Envelope,Technician 03,February,2023-02-01,2023-02-07,2023-01-30,-8,13,On Time
+Building E,Structural / Building Envelope,Technician 03,March,2023-03-08,2023-03-14,2023-03-06,-8,10,On Time
+Building G,General Facility Inspection,Technician 07,March,2023-03-01,2023-03-07,2023-02-25,-10,133,On Time
+Building A,Mechanical / Utility Systems,Technician 02,February,2023-02-08,2023-02-14,2023-02-11,-3,15,On Time
+Building F,Structural / Building Envelope,Technician 07,February,2023-02-15,2023-02-21,2023-02-16,-5,7,On Time
+Building G,Mechanical / Utility Systems,Technician 03,April,2023-04-01,2023-04-07,2023-04-04,-3,11,On Time
+Building D,Electrical / Lighting,Technician 02,March,2023-03-15,2023-03-21,2023-03-11,-10,9,On Time
+Building A,Vendor-Managed,Technician 03,June,2023-06-22,2023-06-28,2023-06-24,-4,65,On Time
+Building G,Electrical / Lighting,Technician 03,February,2023-02-01,2023-02-07,2023-01-31,-7,13,On Time
+Building O,Electrical / Lighting,Technician 02,January,2023-01-22,2023-01-28,2023-01-23,-5,8,On Time
+Building E,Structural / Building Envelope,Technician 03,May,2023-05-22,2023-05-28,2023-05-23,-5,12,On Time
+Building V,General Facility Inspection,Technician 01,May,2023-05-01,2023-05-07,2023-05-11,4,18,Late
+Building F,General Facility Inspection,Technician 02,February,2023-02-22,2023-02-28,2023-03-04,4,15,Late
+Building E,Structural / Building Envelope,Technician 04,February,2023-02-15,2023-02-21,2023-02-15,-6,19,On Time
+Building E,Structural / Building Envelope,Technician 03,February,2023-02-22,2023-02-28,2023-02-18,-10,8,On Time
+Building B,Electrical / Lighting,Technician 06,April,2023-04-15,2023-04-21,2023-05-05,14,11,Late
+Building S,Mechanical / Utility Systems,Technician 02,March,2023-03-22,2023-03-28,2023-03-19,-9,10,On Time
+Building B,Electrical / Lighting,Technician 09,February,2023-02-08,2023-02-14,2023-02-13,-1,8,On Time
+Building D,Structural / Building Envelope,Technician 06,January,2023-01-22,2023-01-28,2023-01-18,-10,13,On Time
+Building A,Mechanical / Utility Systems,Technician 09,March,2023-03-22,2023-03-28,2023-03-20,-8,12,On Time
+Building G,General Facility Inspection,Technician 07,June,2023-06-22,2023-06-28,2023-06-21,-7,4,On Time
+Building F,General Facility Inspection,Technician 01,April,2023-04-22,2023-04-28,2023-04-28,0,106,On Time
+Building A,Electrical / Lighting,Technician 04,March,2023-03-01,2023-03-07,2023-03-14,7,9,Late
+Building D,Electrical / Lighting,Technician 01,January,2023-01-15,2023-01-21,2023-01-13,-8,4,On Time
+Building E,Structural / Building Envelope,Technician 06,February,2023-02-15,2023-02-21,2023-02-16,-5,14,On Time
+Building A,Structural / Building Envelope,Technician 04,February,2023-02-22,2023-02-28,2023-02-25,-3,12,On Time
+Building D,Electrical / Lighting,Technician 02,May,2023-05-22,2023-05-28,2023-05-25,-3,14,On Time
+Building G,Electrical / Lighting,Technician 08,May,2023-05-22,2023-05-28,2023-05-26,-2,139,On Time
+Building A,Electrical / Lighting,Technician 01,June,2023-06-08,2023-06-14,2023-06-06,-8,3,On Time
+Building A,Electrical / Lighting,Technician 04,June,2023-06-08,2023-06-14,2023-06-13,-1,15,On Time
+Building A,Structural / Building Envelope,Technician 05,June,2023-06-01,2023-06-07,2023-06-07,0,144,On Time
+Building D,Plumbing / Drainage,Technician 01,June,2023-06-08,2023-06-14,2023-06-08,-6,80,On Time
+Building E,Structural / Building Envelope,Technician 04,January,2023-01-15,2023-01-21,2023-02-05,15,109,Late
+Building B,Structural / Building Envelope,Technician 06,February,2023-02-08,2023-02-14,2023-02-26,12,8,Late
+Building F,Structural / Building Envelope,Technician 01,March,2023-03-01,2023-03-07,2023-02-25,-10,11,On Time
+Building C,Mechanical / Utility Systems,Technician 03,April,2023-04-15,2023-04-21,2023-04-18,-3,42,On Time
+Building B,Structural / Building Envelope,Technician 02,January,2023-01-01,2023-01-07,2023-01-04,-3,8,On Time
+Building I,Mechanical / Utility Systems,Technician 04,May,2023-05-15,2023-05-21,2023-05-20,-1,89,On Time
+Building C,Structural / Building Envelope,Technician 01,April,2023-04-22,2023-04-28,2023-04-26,-2,14,On Time
+Building B,General Facility Inspection,Technician 08,April,2023-04-15,2023-04-21,2023-04-17,-4,10,On Time
+Building B,Plumbing / Drainage,Technician 07,February,2023-02-01,2023-02-07,2023-02-19,12,5,Late
+Building T,Structural / Building Envelope,Technician 01,February,2023-02-01,2023-02-07,2023-02-04,-3,10,On Time
+Building S,Structural / Building Envelope,Technician 02,February,2023-02-08,2023-02-14,2023-02-14,0,7,On Time
+Building M,Structural / Building Envelope,Technician 04,May,2023-05-01,2023-05-07,2023-05-14,7,10,Late
+Building R,Structural / Building Envelope,Technician 05,April,2023-04-08,2023-04-14,2023-04-16,2,141,Late
+Building F,Structural / Building Envelope,Technician 03,May,2023-05-01,2023-05-07,2023-04-29,-8,14,On Time
+Building F,Structural / Building Envelope,Technician 01,February,2023-02-15,2023-02-21,2023-02-14,-7,8,On Time
+Building A,Structural / Building Envelope,Technician 01,March,2023-03-15,2023-03-21,2023-03-11,-10,10,On Time
+Building U,Mechanical / Utility Systems,Technician 09,March,2023-03-08,2023-03-14,2023-03-26,12,12,Late
+Building O,Electrical / Lighting,Technician 03,May,2023-05-22,2023-05-28,2023-05-24,-4,106,On Time
+Building B,Structural / Building Envelope,Technician 07,May,2023-05-22,2023-05-28,2023-05-23,-5,8,On Time
+Building H,Plumbing / Drainage,Technician 03,February,2023-02-01,2023-02-07,2023-01-29,-9,15,On Time
+Building D,Plumbing / Drainage,Technician 08,June,2023-06-08,2023-06-14,2023-06-13,-1,137,On Time
+Building T,Mechanical / Utility Systems,Technician 01,January,2023-01-08,2023-01-14,2023-01-10,-4,104,On Time
+Building B,Plumbing / Drainage,Technician 01,June,2023-06-08,2023-06-14,2023-06-24,10,73,Late
+Building I,Electrical / Lighting,Technician 08,January,2023-01-15,2023-01-21,2023-02-06,16,11,Late
+Building B,General Facility Inspection,Technician 08,February,2023-02-01,2023-02-07,2023-02-02,-5,15,On Time
+Building B,Structural / Building Envelope,Technician 02,May,2023-05-15,2023-05-21,2023-05-11,-10,7,On Time
+Building A,Electrical / Lighting,Technician 02,February,2023-02-22,2023-02-28,2023-02-19,-9,4,On Time
+Building A,Structural / Building Envelope,Technician 03,March,2023-03-01,2023-03-07,2023-03-06,-1,22,On Time
+Building D,Plumbing / Drainage,Technician 03,March,2023-03-01,2023-03-07,2023-03-03,-4,14,On Time
+Building C,Structural / Building Envelope,Technician 01,February,2023-02-08,2023-02-14,2023-02-13,-1,12,On Time
+Building B,Structural / Building Envelope,Technician 07,May,2023-05-08,2023-05-14,2023-05-09,-5,6,On Time
+Building A,Electrical / Lighting,Technician 02,May,2023-05-01,2023-05-07,2023-05-16,9,7,Late
+Building U,Structural / Building Envelope,Technician 05,May,2023-05-01,2023-05-07,2023-05-17,10,67,Late
+Building A,Vendor-Managed,Technician 01,March,2023-03-22,2023-03-28,2023-03-25,-3,8,On Time
+Building G,Electrical / Lighting,Technician 01,April,2023-04-22,2023-04-28,2023-04-19,-9,15,On Time
+Building J,Mechanical / Utility Systems,Technician 04,February,2023-02-08,2023-02-14,2023-02-10,-4,123,On Time
+Building V,General Facility Inspection,Technician 02,February,2023-02-01,2023-02-07,2023-02-15,8,113,Late
+Building B,Electrical / Lighting,Technician 04,February,2023-02-22,2023-02-28,2023-02-25,-3,8,On Time
+Building A,Compliance / Regulatory,Technician 01,June,2023-06-22,2023-06-28,2023-06-24,-4,12,On Time
+Building B,General Facility Inspection,Technician 08,June,2023-06-15,2023-06-21,2023-06-17,-4,14,On Time
+Building C,Mechanical / Utility Systems,Technician 05,May,2023-05-22,2023-05-28,2023-05-22,-6,43,On Time
+Building J,Mechanical / Utility Systems,Technician 07,April,2023-04-01,2023-04-07,2023-04-02,-5,16,On Time
+Building G,Mechanical / Utility Systems,Technician 01,March,2023-03-15,2023-03-21,2023-03-19,-2,12,On Time
+Building B,Electrical / Lighting,Technician 02,April,2023-04-01,2023-04-07,2023-04-07,0,14,On Time
+Building D,Plumbing / Drainage,Technician 03,April,2023-04-22,2023-04-28,2023-04-26,-2,4,On Time
+Building B,General Facility Inspection,Technician 04,March,2023-03-15,2023-03-21,2023-03-15,-6,15,On Time
+Building G,Mechanical / Utility Systems,Technician 02,February,2023-02-08,2023-02-14,2023-02-23,9,11,Late
+Building C,Structural / Building Envelope,Technician 01,February,2023-02-15,2023-02-21,2023-02-17,-4,12,On Time
+Building B,Structural / Building Envelope,Technician 03,June,2023-06-15,2023-06-21,2023-06-12,-9,76,On Time
+Building D,Mechanical / Utility Systems,Technician 02,March,2023-03-08,2023-03-14,2023-03-11,-3,7,On Time
+Building D,Structural / Building Envelope,Technician 03,June,2023-06-08,2023-06-14,2023-06-04,-10,8,On Time
+Building N,General Facility Inspection,Technician 01,February,2023-02-08,2023-02-14,2023-02-13,-1,130,On Time
+Building D,Plumbing / Drainage,Technician 02,April,2023-04-15,2023-04-21,2023-04-21,0,11,On Time
+Building A,Compliance / Regulatory,Technician 04,February,2023-02-08,2023-02-14,2023-02-12,-2,62,On Time
+Building A,Electrical / Lighting,Technician 03,February,2023-02-01,2023-02-07,2023-02-09,2,130,Late
+Building D,Plumbing / Drainage,Technician 02,January,2023-01-01,2023-01-07,2023-01-02,-5,79,On Time
+Building E,Structural / Building Envelope,Technician 04,January,2023-01-08,2023-01-14,2023-01-14,0,19,On Time
