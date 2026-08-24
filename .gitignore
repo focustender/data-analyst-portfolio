@@ -14,3 +14,9 @@ __pycache__/
 
 # Raw unanonymized source data, real employer data, never commit as-is
 GRIFOLS_work/
+
+# Personal learning/annotated notebook copies, not part of the portfolio deliverable
+06-subscription-economics/learning-notes/
+
+# Local agent handoff notes — not for the public repo
+CLAUDE.md

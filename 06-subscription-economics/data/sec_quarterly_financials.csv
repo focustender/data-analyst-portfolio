@@ -1,0 +1,329 @@
+company,cik,metric,concept,period_type,period_start,period_end,fy,fp,form,value,filed
+Hims & Hers,1773751,marketing_expense,MarketingExpense,annual,2019-01-01,2019-12-31,2021,FY,10-K,63156000,2022-02-24
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2020-01-01,2020-03-31,2021,Q1,10-Q,12773000,2021-05-17
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2020-04-01,2020-06-30,2021,Q2,10-Q,11800000,2021-08-11
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2020-07-01,2020-09-30,2021,Q3,10-Q,15102000,2021-11-10
+Hims & Hers,1773751,marketing_expense,MarketingExpense,annual,2020-01-01,2020-12-31,2022,FY,10-K,58989000,2023-02-27
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2021-01-01,2021-03-31,2022,Q1,10-Q,26958000,2022-05-09
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2021-04-01,2021-06-30,2022,Q2,10-Q,27944000,2022-08-08
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2021-07-01,2021-09-30,2022,Q3,10-Q,38293000,2022-11-07
+Hims & Hers,1773751,marketing_expense,MarketingExpense,annual,2021-01-01,2021-12-31,2023,FY,10-K,135902000,2024-02-26
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2022-01-01,2022-03-31,2023,Q1,10-Q,48093000,2023-05-08
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2022-04-01,2022-06-30,2023,Q2,10-Q,60490000,2023-08-07
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2022-07-01,2022-09-30,2023,Q3,10-Q,78462000,2023-11-06
+Hims & Hers,1773751,marketing_expense,MarketingExpense,annual,2022-01-01,2022-12-31,2024,FY,10-K,272587000,2025-02-24
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2023-01-01,2023-03-31,2024,Q1,10-Q,97245000,2024-05-06
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2023-04-01,2023-06-30,2024,Q2,10-Q,107219000,2024-08-05
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2023-07-01,2023-09-30,2024,Q3,10-Q,116076000,2024-11-04
+Hims & Hers,1773751,marketing_expense,MarketingExpense,annual,2023-01-01,2023-12-31,2025,FY,10-K,446435000,2026-02-23
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2024-01-01,2024-03-31,2025,Q1,10-Q,130553000,2025-05-05
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2024-04-01,2024-06-30,2025,Q2,10-Q,144922000,2025-08-04
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2024-07-01,2024-09-30,2025,Q3,10-Q,182284000,2025-11-03
+Hims & Hers,1773751,marketing_expense,MarketingExpense,annual,2024-01-01,2024-12-31,2025,FY,10-K,678844000,2026-02-23
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2025-01-01,2025-03-31,2026,Q1,10-Q,231235000,2026-05-11
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2025-04-01,2025-06-30,2026,Q2,10-Q,217862000,2026-08-10
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2025-07-01,2025-09-30,2025,Q3,10-Q,232150000,2025-11-03
+Hims & Hers,1773751,marketing_expense,MarketingExpense,annual,2025-01-01,2025-12-31,2025,FY,10-K,919296000,2026-02-23
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2026-01-01,2026-03-31,2026,Q1,10-Q,222003000,2026-05-11
+Hims & Hers,1773751,marketing_expense,MarketingExpense,quarterly,2026-04-01,2026-06-30,2026,Q2,10-Q,262236000,2026-08-10
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2019-04-09,2019-06-30,2020,Q3,10-Q,-16606,2020-11-13
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2019-07-01,2019-09-30,2020,Q3,10-Q,436045,2020-11-13
+Hims & Hers,1773751,net_income,NetIncomeLoss,annual,2019-01-01,2019-12-31,2021,FY,10-K,-72064000,2022-02-24
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2020-01-01,2020-03-31,2021,Q3,10-Q,-6033000,2021-11-10
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2020-04-01,2020-06-30,2021,Q3,10-Q,-981000,2021-11-10
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2020-07-01,2020-09-30,2021,Q3,10-Q,-5871000,2021-11-10
+Hims & Hers,1773751,net_income,NetIncomeLoss,annual,2020-01-01,2020-12-31,2022,FY,10-K,-18114000,2023-02-27
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2021-01-01,2021-03-31,2022,Q3,10-Q,-51404000,2022-11-07
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2021-04-01,2021-06-30,2022,Q3,10-Q,-9153000,2022-11-07
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2021-07-01,2021-09-30,2022,Q3,10-Q,-15941000,2022-11-07
+Hims & Hers,1773751,net_income,NetIncomeLoss,annual,2021-01-01,2021-12-31,2023,FY,10-K,-107659000,2024-02-26
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2022-01-01,2022-03-31,2023,Q3,10-Q,-16252000,2023-11-06
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2022-04-01,2022-06-30,2023,Q3,10-Q,-19679000,2023-11-06
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2022-07-01,2022-09-30,2023,Q3,10-Q,-18840000,2023-11-06
+Hims & Hers,1773751,net_income,NetIncomeLoss,annual,2022-01-01,2022-12-31,2024,FY,10-K,-65678000,2025-02-24
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2023-01-01,2023-03-31,2024,Q3,10-Q,-10067000,2024-11-04
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2023-04-01,2023-06-30,2024,Q3,10-Q,-7157000,2024-11-04
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2023-07-01,2023-09-30,2024,Q3,10-Q,-7567000,2024-11-04
+Hims & Hers,1773751,net_income,NetIncomeLoss,annual,2023-01-01,2023-12-31,2025,FY,10-K,-23546000,2026-02-23
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2024-01-01,2024-03-31,2025,Q3,10-Q,11128000,2025-11-03
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2024-04-01,2024-06-30,2025,Q3,10-Q,13297000,2025-11-03
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2024-07-01,2024-09-30,2025,Q3,10-Q,75588000,2025-11-03
+Hims & Hers,1773751,net_income,NetIncomeLoss,annual,2024-01-01,2024-12-31,2025,FY,10-K,126038000,2026-02-23
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2025-01-01,2025-03-31,2026,Q2,10-Q,49485000,2026-08-10
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2025-04-01,2025-06-30,2026,Q2,10-Q,42505000,2026-08-10
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2025-07-01,2025-09-30,2025,Q3,10-Q,15774000,2025-11-03
+Hims & Hers,1773751,net_income,NetIncomeLoss,annual,2025-01-01,2025-12-31,2025,FY,10-K,128365000,2026-02-23
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2026-01-01,2026-03-31,2026,Q2,10-Q,-92115000,2026-08-10
+Hims & Hers,1773751,net_income,NetIncomeLoss,quarterly,2026-04-01,2026-06-30,2026,Q2,10-Q,-86290000,2026-08-10
+Hims & Hers,1773751,opex_total,OperatingExpenses,annual,2019-01-01,2019-12-31,2021,FY,10-K,119019000,2022-02-24
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2020-01-01,2020-03-31,2021,Q1,10-Q,26837000,2021-05-17
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2020-04-01,2020-06-30,2021,Q2,10-Q,26641000,2021-08-11
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2020-07-01,2020-09-30,2021,Q3,10-Q,34598000,2021-11-10
+Hims & Hers,1773751,opex_total,OperatingExpenses,annual,2020-01-01,2020-12-31,2022,FY,10-K,124594000,2023-02-27
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2021-01-01,2021-03-31,2022,Q1,10-Q,88656000,2022-05-09
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2021-04-01,2021-06-30,2022,Q2,10-Q,64684000,2022-08-08
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2021-07-01,2021-09-30,2022,Q3,10-Q,82533000,2022-11-07
+Hims & Hers,1773751,opex_total,OperatingExpenses,annual,2021-01-01,2021-12-31,2023,FY,10-K,319536000,2024-02-26
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2022-01-01,2022-03-31,2023,Q1,10-Q,91675000,2023-05-08
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2022-04-01,2022-06-30,2023,Q2,10-Q,107366000,2023-08-07
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2022-07-01,2022-09-30,2023,Q3,10-Q,134436000,2023-11-06
+Hims & Hers,1773751,opex_total,OperatingExpenses,annual,2022-01-01,2022-12-31,2024,FY,10-K,477419000,2025-02-24
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2023-01-01,2023-03-31,2024,Q1,10-Q,164688000,2024-05-06
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2023-04-01,2023-06-30,2024,Q2,10-Q,179394000,2024-08-05
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2023-07-01,2023-09-30,2024,Q3,10-Q,195862000,2024-11-04
+Hims & Hers,1773751,opex_total,OperatingExpenses,annual,2023-01-01,2023-12-31,2025,FY,10-K,744402000,2026-02-23
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2024-01-01,2024-03-31,2025,Q1,10-Q,219192000,2025-05-05
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2024-04-01,2024-06-30,2025,Q2,10-Q,245583000,2025-08-04
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2024-07-01,2024-09-30,2025,Q3,10-Q,295512000,2025-11-03
+Hims & Hers,1773751,opex_total,OperatingExpenses,annual,2024-01-01,2024-12-31,2025,FY,10-K,1111232000,2026-02-23
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2025-01-01,2025-03-31,2026,Q1,10-Q,372792000,2026-05-11
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2025-04-01,2025-06-30,2026,Q2,10-Q,389473000,2026-08-10
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2025-07-01,2025-09-30,2025,Q3,10-Q,430251000,2025-11-03
+Hims & Hers,1773751,opex_total,OperatingExpenses,annual,2025-01-01,2025-12-31,2025,FY,10-K,1627765000,2026-02-23
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2026-01-01,2026-03-31,2026,Q1,10-Q,475110000,2026-05-11
+Hims & Hers,1773751,opex_total,OperatingExpenses,quarterly,2026-04-01,2026-06-30,2026,Q2,10-Q,577995000,2026-08-10
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2019-01-01,2019-12-31,2021,FY,10-K,82558000,2022-02-24
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2020-01-01,2020-03-31,2021,Q1,10-Q,30063000,2021-05-17
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2020-04-01,2020-06-30,2021,Q2,10-Q,35904000,2021-08-11
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2020-07-01,2020-09-30,2021,Q3,10-Q,41324000,2021-11-10
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2020-01-01,2020-12-31,2022,FY,10-K,148757000,2023-02-27
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2021-01-01,2021-03-31,2022,Q1,10-Q,52314000,2022-05-09
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2021-04-01,2021-06-30,2022,Q2,10-Q,60692000,2022-08-08
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2021-07-01,2021-09-30,2022,Q3,10-Q,74173000,2022-11-07
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2021-01-01,2021-12-31,2023,FY,10-K,271878000,2024-02-26
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2022-01-01,2022-03-31,2023,Q1,10-Q,101314000,2023-05-08
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2022-04-01,2022-06-30,2023,Q2,10-Q,113563000,2023-08-07
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2022-07-01,2022-09-30,2023,Q3,10-Q,144836000,2023-11-06
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2022-01-01,2022-12-31,2024,FY,10-K,526916000,2025-02-24
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2023-01-01,2023-03-31,2024,Q1,10-Q,190770000,2024-05-06
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2023-04-01,2023-06-30,2024,Q2,10-Q,207912000,2024-08-05
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2023-07-01,2023-09-30,2024,Q3,10-Q,226699000,2024-11-04
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2023-01-01,2023-12-31,2025,FY,10-K,872000000,2026-02-23
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2024-01-01,2024-03-31,2025,Q1,10-Q,278171000,2025-05-05
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2024-04-01,2024-06-30,2025,Q2,10-Q,315648000,2025-08-04
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2024-07-01,2024-09-30,2025,Q3,10-Q,401556000,2025-11-03
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2024-01-01,2024-12-31,2025,FY,10-K,1476514000,2026-02-23
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2025-01-01,2025-03-31,2026,Q1,10-Q,586010000,2026-05-11
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2025-04-01,2025-06-30,2026,Q2,10-Q,544833000,2026-08-10
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2025-07-01,2025-09-30,2025,Q3,10-Q,598976000,2025-11-03
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2025-01-01,2025-12-31,2025,FY,10-K,2347637000,2026-02-23
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2026-01-01,2026-03-31,2026,Q1,10-Q,608104000,2026-05-11
+Hims & Hers,1773751,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2026-04-01,2026-06-30,2026,Q2,10-Q,753214000,2026-08-10
+LifeMD,948320,marketing_expense,MarketingExpense,annual,2014-01-01,2014-12-31,2015,FY,10-K,57248,2016-03-30
+LifeMD,948320,marketing_expense,MarketingExpense,annual,2015-01-01,2015-12-31,2016,FY,10-K,230661,2017-05-24
+LifeMD,948320,marketing_expense,MarketingExpense,quarterly,2016-07-01,2016-09-30,2017,Q3,10-Q,554536,2017-11-14
+LifeMD,948320,marketing_expense,MarketingExpense,annual,2016-01-01,2016-12-31,2017,FY,10-K,1710357,2018-04-02
+LifeMD,948320,marketing_expense,MarketingExpense,quarterly,2017-01-01,2017-03-31,2018,Q1,10-Q,10800,2018-06-27
+LifeMD,948320,marketing_expense,MarketingExpense,quarterly,2017-04-01,2017-06-30,2018,Q2,10-Q,289070,2018-08-17
+LifeMD,948320,marketing_expense,MarketingExpense,quarterly,2017-07-01,2017-09-30,2018,Q3,10-Q,882845,2018-11-14
+LifeMD,948320,marketing_expense,MarketingExpense,annual,2017-01-01,2017-12-31,2018,FY,10-K,1641358,2019-04-01
+LifeMD,948320,marketing_expense,MarketingExpense,quarterly,2018-01-01,2018-03-31,2019,Q1,10-Q,897164,2019-05-15
+LifeMD,948320,marketing_expense,MarketingExpense,quarterly,2018-04-01,2018-06-30,2019,Q3,10-Q,1407911,2019-11-14
+LifeMD,948320,marketing_expense,MarketingExpense,quarterly,2018-07-01,2018-09-30,2018,Q3,10-Q,1407911,2018-11-14
+LifeMD,948320,marketing_expense,MarketingExpense,annual,2018-01-01,2018-12-31,2018,FY,10-K,5080131,2019-04-01
+LifeMD,948320,marketing_expense,MarketingExpense,quarterly,2019-01-01,2019-03-31,2019,Q1,10-Q,1691812,2019-05-15
+LifeMD,948320,marketing_expense,MarketingExpense,quarterly,2019-04-01,2019-06-30,2019,Q2,10-Q,1815082,2019-08-14
+LifeMD,948320,marketing_expense,MarketingExpense,quarterly,2019-07-01,2019-09-30,2019,Q3,10-Q,2068017,2019-11-14
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2012-01-01,2012-03-31,2013,Q1,10-Q,-28293,2013-05-14
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2012-04-01,2012-06-30,2013,Q2,10-Q,-186842,2013-08-14
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2012-07-01,2012-09-30,2013,Q3,10-Q,-159341,2013-11-14
+LifeMD,948320,net_income,NetIncomeLoss,annual,2012-01-01,2012-12-31,2013,FY,10-K,-445649,2014-03-28
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2013-01-01,2013-03-31,2014,Q1,10-Q,-41487,2014-05-15
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2013-03-31,2013-06-30,2014,Q2,10-Q,-15854,2014-08-14
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2013-07-01,2013-09-30,2014,Q3,10-Q,-139366,2014-11-14
+LifeMD,948320,net_income,NetIncomeLoss,annual,2013-01-01,2013-12-31,2014,FY,10-K,-268262,2015-03-30
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2014-01-01,2014-03-31,2015,Q1,10-Q,-140939,2015-05-14
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2014-04-01,2014-06-30,2015,Q2,10-Q,-71505,2015-08-13
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2014-07-01,2014-09-30,2015,Q3,10-Q,-103904,2015-11-13
+LifeMD,948320,net_income,NetIncomeLoss,annual,2014-01-01,2014-12-31,2015,FY,10-K,-460485,2016-03-30
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2015-01-01,2015-03-31,2016,Q1,10-Q,1666,2016-05-16
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2015-04-01,2015-06-30,2016,Q2,10-Q,-21028,2016-08-15
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2015-07-01,2015-09-30,2016,Q3,10-Q,8119,2016-11-14
+LifeMD,948320,net_income,NetIncomeLoss,annual,2015-01-01,2015-12-31,2016,FY,10-K,-61992,2017-05-24
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2016-01-01,2016-03-31,2017,Q1,10-Q,-62049,2017-07-07
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2016-04-04,2016-06-30,2017,Q2,10-Q,-199976,2017-08-14
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2016-07-01,2016-09-30,2017,Q3,10-Q,-226651,2017-11-14
+LifeMD,948320,net_income,NetIncomeLoss,annual,2016-01-01,2016-12-31,2017,FY,10-K,-1107544,2018-04-02
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2017-01-01,2017-03-31,2018,Q1,10-Q,-1044805,2018-06-27
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2017-04-01,2017-06-30,2018,Q2,10-Q,737489,2018-08-17
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2017-07-01,2017-09-30,2018,Q3,10-Q,-679063,2018-11-14
+LifeMD,948320,net_income,NetIncomeLoss,annual,2017-01-01,2017-12-31,2018,FY,10-K,-1205961,2019-04-01
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2018-01-01,2018-03-31,2019,Q1,10-Q,627277,2019-05-15
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2018-04-01,2018-06-30,2019,Q3,10-Q,-1048795,2019-11-14
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2018-07-01,2018-09-30,2018,Q3,10-Q,-548977,2018-11-14
+LifeMD,948320,net_income,NetIncomeLoss,annual,2018-01-01,2018-12-31,2019,FY,10-K,-1240828,2020-03-30
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2019-01-01,2019-03-31,2020,Q1,10-Q,-663747,2020-05-19
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2019-04-01,2019-06-30,2020,Q2,10-Q,-818103,2020-08-14
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2019-07-01,2019-09-30,2020,Q3,10-Q,-943804,2020-11-16
+LifeMD,948320,net_income,NetIncomeLoss,annual,2019-01-01,2019-12-31,2020,FY,10-K,-3137203,2021-03-30
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2020-01-01,2020-03-31,2020,Q1,10-Q,-2394728,2020-05-19
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2020-04-01,2020-06-30,2020,Q2,10-Q,-3379116,2020-08-14
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2020-07-01,2020-09-30,2021,Q3,10-Q,-20622370,2021-11-10
+LifeMD,948320,net_income,NetIncomeLoss,annual,2020-01-01,2020-12-31,2021,FY,10-K,-58646943,2022-03-07
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2021-01-01,2021-03-31,2022,Q1,10-Q,-11602383,2022-05-13
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2021-04-01,2021-06-30,2022,Q2,10-Q,-16830700,2022-08-11
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2021-07-01,2021-09-30,2022,Q3,10-Q,-14353375,2022-11-10
+LifeMD,948320,net_income,NetIncomeLoss,annual,2021-01-01,2021-12-31,2022,FY,10-K,-60897704,2023-03-22
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2022-01-01,2022-03-31,2023,Q1,10-Q,-13299675,2023-05-12
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2022-04-01,2022-06-30,2023,Q2,10-Q,-13018962,2023-08-09
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2022-07-01,2022-09-30,2023,Q3,10-Q,-7281673,2023-11-08
+LifeMD,948320,net_income,NetIncomeLoss,annual,2022-01-01,2022-12-31,2023,FY,10-K,-45535659,2024-03-11
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2023-01-01,2023-03-31,2024,Q1,10-Q,-4008456,2024-05-08
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2023-04-01,2023-06-30,2024,Q2,10-Q,-6733000,2024-08-07
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2023-07-01,2023-09-30,2024,Q3,10-Q,-6122435,2024-11-07
+LifeMD,948320,net_income,NetIncomeLoss,annual,2023-01-01,2023-12-31,2024,FY,10-K,-20595992,2025-03-11
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2024-01-01,2024-03-31,2025,Q1,10-Q,-6768355,2025-05-06
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2024-04-01,2024-06-30,2025,Q2,10-Q,-6875640,2025-08-05
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2024-07-01,2024-09-30,2025,Q3,10-Q,-4657922,2025-11-17
+LifeMD,948320,net_income,NetIncomeLoss,annual,2024-01-01,2024-12-31,2025,FY,10-K,-21409016,2026-03-10
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2025-01-01,2025-03-31,2026,Q1,10-Q,-183778,2026-05-06
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2025-04-01,2025-06-30,2026,Q2,10-Q,-1619664,2026-08-05
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2025-07-01,2025-09-30,2025,Q3,10-Q,-3806117,2025-11-17
+LifeMD,948320,net_income,NetIncomeLoss,annual,2025-01-01,2025-12-31,2025,FY,10-K,14354106,2026-03-10
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2026-01-01,2026-03-31,2026,Q1,10-Q,-8872596,2026-05-06
+LifeMD,948320,net_income,NetIncomeLoss,quarterly,2026-04-01,2026-06-30,2026,Q2,10-Q,-7083941,2026-08-05
+LifeMD,948320,opex_total,CostsAndExpenses,quarterly,2020-07-01,2020-09-30,2021,Q3,10-Q,214788,2021-11-10
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2018-01-01,2018-12-31,2019,FY,10-K,42515,2020-03-30
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2019-01-01,2019-03-31,2020,Q1,10-Q,2698990,2020-05-19
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2019-04-01,2019-06-30,2020,Q2,10-Q,2698407,2020-08-14
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2019-07-01,2019-09-30,2020,Q3,10-Q,3126727,2020-11-16
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2019-01-01,2019-12-31,2020,FY,10-K,12468578,2021-03-30
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2020-01-01,2020-03-31,2021,Q1,10-Q,4304812,2021-05-14
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2020-04-01,2020-06-30,2021,Q2,10-Q,9089783,2021-08-13
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2020-07-01,2020-09-30,2021,Q3,10-Q,11005763,2021-11-10
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2020-01-01,2020-12-31,2021,FY,10-K,37293910,2022-03-07
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2021-01-01,2021-03-31,2022,Q1,10-Q,18198112,2022-05-13
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2021-04-01,2021-06-30,2022,Q2,10-Q,22313611,2022-08-11
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2021-07-01,2021-09-30,2022,Q3,10-Q,24947199,2022-11-10
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2021-01-01,2021-12-31,2022,FY,10-K,92875806,2023-03-22
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2022-01-01,2022-03-31,2023,Q1,10-Q,29042837,2023-05-12
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2022-04-01,2022-06-30,2023,Q2,10-Q,30458498,2023-08-09
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2022-07-01,2022-09-30,2023,Q3,10-Q,31412469,2023-11-08
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2022-01-01,2022-12-31,2023,FY,10-K,119033520,2024-03-11
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2023-01-01,2023-03-31,2024,Q1,10-Q,33126335,2024-05-08
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2023-04-01,2023-06-30,2024,Q2,10-Q,35946913,2024-08-07
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2023-07-01,2023-09-30,2024,Q3,10-Q,38613911,2024-11-07
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2023-01-01,2023-12-31,2024,FY,10-K,152547006,2025-03-11
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2024-01-01,2024-03-31,2025,Q1,10-Q,44144264,2025-05-06
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2024-04-01,2024-06-30,2025,Q2,10-Q,50661845,2025-08-05
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2024-07-01,2024-09-30,2025,Q3,10-Q,53272294,2025-11-17
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2024-01-01,2024-12-31,2025,FY,10-K,154824075,2026-03-10
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2025-01-01,2025-03-31,2026,Q1,10-Q,50887899,2026-05-06
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2025-04-01,2025-06-30,2026,Q2,10-Q,49018882,2026-08-05
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2025-07-01,2025-09-30,2025,Q3,10-Q,60172470,2025-11-17
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2025-01-01,2025-12-31,2025,FY,10-K,194055198,2026-03-10
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2026-01-01,2026-03-31,2026,Q1,10-Q,50162956,2026-05-06
+LifeMD,948320,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2026-04-01,2026-06-30,2026,Q2,10-Q,47281085,2026-08-05
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2013-01-01,2013-12-31,2015,FY,10-K,-6019000,2016-03-03
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2014-04-01,2014-06-30,2015,Q2,10-Q,-3200000,2015-08-12
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2014-07-01,2014-09-30,2015,Q3,10-Q,-4529000,2015-11-02
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2014-01-01,2014-12-31,2016,FY,10-K,-17037000,2017-03-01
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2015-01-01,2015-03-31,2016,Q1,10-Q,-12703000,2016-05-10
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2015-04-01,2015-06-30,2016,Q2,10-Q,-17064000,2016-08-03
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2015-07-01,2015-09-30,2016,Q3,10-Q,-13246000,2016-10-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2015-01-01,2015-12-31,2017,FY,10-K,-58020000,2018-02-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2016-01-01,2016-03-31,2017,FY,10-K,-15304000,2018-02-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2016-04-01,2016-06-30,2017,FY,10-K,-14879000,2018-02-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2016-07-01,2016-09-30,2017,FY,10-K,-29772000,2018-02-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2016-10-01,2016-12-31,2017,FY,10-K,-14261000,2018-02-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2016-01-01,2016-12-31,2018,FY,10-K,-74216000,2019-02-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2017-01-01,2017-03-31,2018,FY,10-K,-15654000,2019-02-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2017-04-01,2017-06-30,2018,FY,10-K,-15415000,2019-02-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2017-07-01,2017-09-30,2018,FY,10-K,-31330000,2019-02-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2017-10-01,2017-12-31,2018,FY,10-K,-44383000,2019-02-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2017-01-01,2017-12-31,2019,FY,10-K,-106782000,2020-02-26
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2018-01-01,2018-03-31,2019,FY,10-K,-23862000,2020-02-26
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2018-04-01,2018-06-30,2019,FY,10-K,-25079000,2020-02-26
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2018-07-01,2018-09-30,2019,FY,10-K,-23264000,2020-02-26
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2018-10-01,2018-12-31,2019,FY,10-K,-24879000,2020-02-26
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2018-01-01,2018-12-31,2020,FY,10-K,-97084000,2021-03-01
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2019-01-01,2019-03-31,2020,Q3,10-Q,-30150000,2020-11-06
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2019-04-01,2019-06-30,2020,Q3,10-Q,-29324000,2020-11-06
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2019-07-01,2019-09-30,2020,Q3,10-Q,-20346000,2020-11-06
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2019-10-01,2019-12-31,2019,FY,10-K,-19044000,2020-02-26
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2019-01-01,2019-12-31,2021,FY,10-K,-98864000,2022-02-28
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2020-01-01,2020-03-31,2021,Q2,10-Q,-29603000,2021-08-02
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2020-04-01,2020-06-30,2021,Q2,10-Q,-25682000,2021-08-02
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2020-07-01,2020-09-30,2021,Q3,10-Q,-35884000,2021-11-01
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2020-01-01,2020-12-31,2022,FY,10-K,-485136000,2023-03-01
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2021-01-01,2021-03-31,2022,Q1,10-Q,-199649000,2022-05-02
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2021-04-01,2021-06-30,2022,Q2,10-Q,-133819000,2022-08-03
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2021-07-01,2021-09-30,2022,Q3,10-Q,-84340000,2022-11-02
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2021-01-01,2021-12-31,2023,FY,10-K,-428793000,2024-02-23
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2022-01-01,2022-03-31,2023,Q1,10-Q,-6674523000,2023-05-02
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2022-04-01,2022-06-30,2023,Q2,10-Q,-3101461000,2023-07-28
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2022-07-01,2022-09-30,2023,Q3,10-Q,-73476000,2023-10-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2022-01-01,2022-12-31,2024,FY,10-K,-13659531000,2025-02-27
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2023-01-01,2023-03-31,2024,Q1,10-Q,-69228000,2024-04-26
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2023-04-01,2023-06-30,2024,Q2,10-Q,-65177000,2024-08-01
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2023-07-01,2023-09-30,2024,Q3,10-Q,-57073000,2024-10-31
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2023-01-01,2023-12-31,2025,FY,10-K,-220368000,2026-02-26
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2024-01-01,2024-03-31,2025,Q1,10-Q,-81889000,2025-05-01
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2024-04-01,2024-06-30,2025,Q2,10-Q,-837671000,2025-07-30
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2024-07-01,2024-09-30,2025,Q3,10-Q,-33276000,2025-10-30
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2024-01-01,2024-12-31,2025,FY,10-K,-1001245000,2026-02-26
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2025-01-01,2025-03-31,2026,Q1,10-Q,-93012000,2026-04-30
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2025-04-01,2025-06-30,2026,Q2,10-Q,-32660000,2026-07-30
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2025-07-01,2025-09-30,2025,Q3,10-Q,-49507000,2025-10-30
+Teladoc Health,1477449,net_income,NetIncomeLoss,annual,2025-01-01,2025-12-31,2025,FY,10-K,-200322000,2026-02-26
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2026-01-01,2026-03-31,2026,Q1,10-Q,-63837000,2026-04-30
+Teladoc Health,1477449,net_income,NetIncomeLoss,quarterly,2026-04-01,2026-06-30,2026,Q2,10-Q,-38908000,2026-07-30
+Teladoc Health,1477449,opex_total,CostsAndExpenses,annual,2017-01-01,2017-12-31,2019,FY,10-K,308673000,2020-02-26
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2018-01-01,2018-03-31,2019,FY,10-K,108736000,2020-02-26
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2018-04-01,2018-06-30,2019,FY,10-K,112707000,2020-02-26
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2018-07-01,2018-09-30,2019,FY,10-K,126740000,2020-02-26
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2018-10-01,2018-12-31,2019,FY,10-K,140578000,2020-02-26
+Teladoc Health,1477449,opex_total,CostsAndExpenses,annual,2018-01-01,2018-12-31,2020,FY,10-K,488761000,2021-03-01
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2019-01-01,2019-03-31,2020,Q1,10-Q,151460000,2020-04-29
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2019-04-01,2019-06-30,2020,Q2,10-Q,152299000,2020-07-29
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2019-07-01,2019-09-30,2020,Q3,10-Q,157913000,2020-11-06
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2019-10-01,2019-12-31,2019,FY,10-K,172077000,2020-02-26
+Teladoc Health,1477449,opex_total,CostsAndExpenses,annual,2019-01-01,2019-12-31,2021,FY,10-K,633749000,2022-02-28
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2020-01-01,2020-03-31,2021,Q1,10-Q,201810000,2021-05-03
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2020-04-01,2020-06-30,2021,Q2,10-Q,248209000,2021-08-02
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2020-07-01,2020-09-30,2021,Q3,10-Q,308537000,2021-11-01
+Teladoc Health,1477449,opex_total,CostsAndExpenses,annual,2020-01-01,2020-12-31,2022,FY,10-K,1600383000,2023-03-01
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2021-01-01,2021-03-31,2022,Q1,10-Q,538353000,2022-05-02
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2021-04-01,2021-06-30,2022,Q2,10-Q,582087000,2022-08-03
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2021-07-01,2021-09-30,2022,Q3,10-Q,582234000,2022-11-02
+Teladoc Health,1477449,opex_total,CostsAndExpenses,annual,2021-01-01,2021-12-31,2023,FY,10-K,2298338000,2024-02-23
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2022-01-01,2022-03-31,2023,Q1,10-Q,7234729000,2023-05-02
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2022-04-01,2022-06-30,2023,Q2,10-Q,3688931000,2023-07-28
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2022-07-01,2022-09-30,2023,Q3,10-Q,683132000,2023-10-27
+Teladoc Health,1477449,opex_total,CostsAndExpenses,annual,2022-01-01,2022-12-31,2024,FY,10-K,16060054000,2025-02-27
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2023-01-01,2023-03-31,2024,Q1,10-Q,706346000,2024-04-26
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2023-04-01,2023-06-30,2024,Q2,10-Q,724051000,2024-08-01
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2023-07-01,2023-09-30,2024,Q3,10-Q,724963000,2024-10-31
+Teladoc Health,1477449,opex_total,CostsAndExpenses,annual,2023-01-01,2023-12-31,2025,FY,10-K,2850968000,2026-02-26
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2024-01-01,2024-03-31,2025,Q1,10-Q,733253000,2025-05-01
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2024-04-01,2024-06-30,2025,Q2,10-Q,1483592000,2025-07-30
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2024-07-01,2024-09-30,2025,Q3,10-Q,684909000,2025-10-30
+Teladoc Health,1477449,opex_total,CostsAndExpenses,annual,2024-01-01,2024-12-31,2025,FY,10-K,3590460000,2026-02-26
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2025-01-01,2025-03-31,2026,Q1,10-Q,749980000,2026-04-30
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2025-04-01,2025-06-30,2026,Q2,10-Q,686285000,2026-07-30
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2025-07-01,2025-09-30,2025,Q3,10-Q,678401000,2025-10-30
+Teladoc Health,1477449,opex_total,CostsAndExpenses,annual,2025-01-01,2025-12-31,2025,FY,10-K,2792932000,2026-02-26
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2026-01-01,2026-03-31,2026,Q1,10-Q,675613000,2026-04-30
+Teladoc Health,1477449,opex_total,CostsAndExpenses,quarterly,2026-04-01,2026-06-30,2026,Q2,10-Q,644019000,2026-07-30
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2020-01-01,2020-12-31,2022,FY,10-K,1093962000,2023-03-01
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2021-04-01,2021-06-30,2022,Q2,10-Q,503139000,2022-08-03
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2021-07-01,2021-09-30,2022,Q3,10-Q,521658000,2022-11-02
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2021-01-01,2021-12-31,2023,FY,10-K,2032707000,2024-02-23
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2022-01-01,2022-03-31,2023,Q1,10-Q,565350000,2023-05-02
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2022-04-01,2022-06-30,2023,Q2,10-Q,592379000,2023-07-28
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2022-07-01,2022-09-30,2023,Q3,10-Q,611402000,2023-10-27
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2022-01-01,2022-12-31,2024,FY,10-K,2406840000,2025-02-27
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2023-01-01,2023-03-31,2024,Q1,10-Q,629244000,2024-04-26
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2023-04-01,2023-06-30,2024,Q2,10-Q,652406000,2024-08-01
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2023-07-01,2023-09-30,2024,Q3,10-Q,660238000,2024-10-31
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2023-01-01,2023-12-31,2025,FY,10-K,2602415000,2026-02-26
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2024-01-01,2024-03-31,2025,Q1,10-Q,646131000,2025-05-01
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2024-04-01,2024-06-30,2025,Q2,10-Q,642444000,2025-07-30
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2024-07-01,2024-09-30,2025,Q3,10-Q,640508000,2025-10-30
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2024-01-01,2024-12-31,2025,FY,10-K,2569574000,2026-02-26
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2025-01-01,2025-03-31,2026,Q1,10-Q,629369000,2026-04-30
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2025-04-01,2025-06-30,2026,Q2,10-Q,631900000,2026-07-30
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2025-07-01,2025-09-30,2025,Q3,10-Q,626439000,2025-10-30
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,annual,2025-01-01,2025-12-31,2025,FY,10-K,2529977000,2026-02-26
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2026-01-01,2026-03-31,2026,Q1,10-Q,613845000,2026-04-30
+Teladoc Health,1477449,revenue,RevenueFromContractWithCustomerExcludingAssessedTax,quarterly,2026-04-01,2026-06-30,2026,Q2,10-Q,606927000,2026-07-30
